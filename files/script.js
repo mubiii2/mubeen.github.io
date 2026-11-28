@@ -439,18 +439,39 @@ document.addEventListener('DOMContentLoaded', () => {
     resumeBackBtn.addEventListener('click', () => closeResumeScreen(true));
   }
 
-  // Bind Resume Action Buttons
+  // Bind Resume Action Buttons & Tab Switcher
+  const resumeTabDigital = document.getElementById('resumeTabDigital');
+  const resumeTabPdf = document.getElementById('resumeTabPdf');
+  const resumePaper = document.getElementById('resumePaper');
+  const resumePdfPreview = document.getElementById('resumePdfPreview');
+
+  if (resumeTabDigital && resumeTabPdf && resumePaper && resumePdfPreview) {
+    resumeTabDigital.addEventListener('click', () => {
+      resumeTabDigital.classList.add('active');
+      resumeTabDigital.setAttribute('aria-selected', 'true');
+      resumeTabPdf.classList.remove('active');
+      resumeTabPdf.setAttribute('aria-selected', 'false');
+      resumePaper.hidden = false;
+      resumePdfPreview.hidden = true;
+    });
+
+    resumeTabPdf.addEventListener('click', () => {
+      resumeTabPdf.classList.add('active');
+      resumeTabPdf.setAttribute('aria-selected', 'true');
+      resumeTabDigital.classList.remove('active');
+      resumeTabDigital.setAttribute('aria-selected', 'false');
+      resumePaper.hidden = true;
+      resumePdfPreview.hidden = false;
+    });
+  }
+
   if (resumePrintBtn) {
     resumePrintBtn.addEventListener('click', () => {
       window.print();
     });
   }
-  if (headerResumeLink) {
-    headerResumeLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      showResumeScreen(true);
-    });
-  }
+
+  // Cross-link from About section to Digital Resume Screen
   if (aboutToResumeBtn) {
     aboutToResumeBtn.addEventListener('click', (e) => {
       e.preventDefault();

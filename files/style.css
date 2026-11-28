@@ -126,7 +126,10 @@ body.panel-active .app-layout {
 }
 
 body.contact-screen-active .app-layout,
-body.about-screen-active .app-layout {
+body.about-screen-active .app-layout,
+body.techart-screen-active .app-layout,
+body.work-screen-active .app-layout,
+body.resume-screen-active .app-layout {
   opacity: 0;
   transform: scale(0.96);
   pointer-events: none;
@@ -3479,6 +3482,92 @@ body:not(.intro-complete) .site-footer {
   max-width: 920px;
   width: 100%;
   margin: 0 auto;
+}
+
+/* Format Switcher (Digital CV vs Embedded PDF) */
+.resume-mode-tabs {
+  display: inline-flex;
+  background: #111418;
+  padding: 0.3rem;
+  border-radius: 6px;
+  border: 1px solid #202630;
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+.resume-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  color: #94a3b8;
+  border: none;
+  padding: 0.48rem 1rem;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.resume-tab-btn:hover {
+  color: #f1f3f5;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.resume-tab-btn.active {
+  background: #1a222c;
+  color: var(--accent-lime);
+  border: 1px solid rgba(199, 255, 61, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.resume-pdf-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.resume-pdf-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 1.1rem;
+  background: #0f1318;
+  border: 1px solid #222c38;
+  border-radius: 6px;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pdf-toolbar-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.pdf-toolbar-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.resume-pdf-frame {
+  width: 100%;
+  height: 850px;
+  min-height: 75vh;
+  border: 1px solid #222c38;
+  border-radius: 6px;
+  background: #0a0c0f;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
 }
 
 .resume-top-actions {
