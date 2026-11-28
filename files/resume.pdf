@@ -1,104 +1,2382 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 7 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 10 0 R
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://drive.google.com/drive/folders/1HmQrwns7AYcc4pAjzBBJzyJVegGrQgem)
->> /Border [ 0 0 0 ] /Rect [ 161.1163 742.0433 249.1283 757.0433 ] /Subtype /Link /Type /Annot
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 11 0 R 12 0 R 13 0 R 16 0 R ]
 >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/mubiii2)
->> /Border [ 0 0 0 ] /Rect [ 257.1283 742.0433 338.1383 757.0433 ] /Subtype /Link /Type /Annot
->>
+[ 17 0 R 18 0 R ]
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/mubeen-m-031a0032b/)
->> /Border [ 0 0 0 ] /Rect [ 346.1383 742.0433 434.1593 757.0433 ] /Subtype /Link /Type /Annot
+/F1 7 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+/F2-0 15 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Author (Mubeen M) /CreationDate (D:20261017075957+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261017075957+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Mubeen M - Technical Artist Resume) /Trapped /False
 >>
 endobj
 11 0 obj
 <<
-/Count 1 /Kids [ 8 0 R ] /Type /Pages
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057drive\056google\056com\057drive\057folders\0571HmQrwns7AYcc4pAjzBBJzyJVegGrQgem)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 161.1163 742.0433 249.1283 757.0433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4029
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057mubiii2)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 257.1283 742.0433 338.1383 757.0433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057mubeen\055m\055031a0032b\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 346.1383 742.0433 434.1593 757.0433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057mubiii2\056github\056io\057mubeen\056github\056io\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 495.2756 751.8898 553.2756 819.8898 ]
+/Subtype /Link
+/Type /Annot
+/P 4 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 13322
 >>
 stream
-Gb!;f=]682&q9"FAAgkqn;PjthqdUb'd."3\JC$iFTa@omQrDPLUI^1-N)m_Z`5Yr#n%tr0]NJ/lD#iT0>G_#LB7D%jki?4E%lui+*>j=R,3@2BbjB<?o6^:n"*iKBc3@P%nn'McdlpU2"<`AXUQ9Jc\6<;c/sA_VqrD'_DK7W%+'D`_D(0R@pn<f^4l<Z+mbh-*K3I#E;C?I?XW^\oN1LV3<-u_lU5ddY"6-tgPuf5@CVW*K4_]LD>B5]dd0H%!W>]\P?>PQYF(>UM)?:oIQSPk%SpJW3?:nmn.i+O`m`7QXh-2Z4q<WCQP6e%rPO-7&#5oio_]?!kN=4V7\/(XT2<QGr.'J1bu!]hi+\e47ON%pe("k"YDmqFP<"QDXR*b_#mE\5I*ZhLgN"ha(NDIq4Gf'6_#ELZAg5ZT1i?8ph<YF_Cp-]Er<$*$j!KOe*^AaZeF@u@g!^C7Euj!?$iu1YFPkPPf2^"-cPRLfDjY9R$lmNbHPQrs[7_Tn^!7g:(V6U1Q36M,%W9`:6*$Y'JKrK/OYoZ'l_el$1ZViL=0nc&4,^%C..Q#.BU>lf_;8Yii)d97rD?ug5qEZW,MB,<[hBdniMs"#9rB,es'>,@\4Esc-B1Ds],+gPS"f"ebp<1\[[;]CXTL:1*6kLb";?'i\Ic62,)jn9(\uTHoc$E@H\U]uY1NO#f/;HerT`.+iO+-:QdW)),&.q%?^k?B;sb1>YH7rMYD2I[NiCW+,>,,W8A1=e[Yq(i<8odicn8TUTC5k!0\+`)IQ\Ica)^m<;[q("#%$Cj!s.6K3_o'ILtbFDiD^K@BY52NR@^C'"0ZmJM%9%>"^7AY)jB\=X#3O*DeBZiMolY!0'&o'#j'Q:!p*Ap;r+]nVj^_,\cL6\jf.VkC)<.[br2q%=3Kbge^P&9onl[D6upJgEUo>u:"Rj9;O6*QH?agK,jEn*Kt)Q<EpJ%52L_U-2H<aqC[1o<jnX\ZA26>5_a6Dp3^"KiIdZF*WK-2Vk-ks_W2:&sSdN>&D@qLan28t.4Bs<5f'`":VWL(7bXd>m>&,WimZ1Hc4nJiBELt":`>h3na.ma5bF:=:EumZ:5dB5iP(I=,%gmk(dMlRs!A"OcRAKM6`N_tr)N=[62[)tY%RJ*;JJ[8p&]Fj26;aNrP_Fo]+a?cNee[)V:U=8OoNi5ilM7L(M]PP-/4<'i1U^Q\+IB-XR#*nr!5H'1@IdatI"9(H%$sj=T&$2FbYX=KO=#5qdP;%>0-_P0UgU!Nesu_j`@)GDeF?129EYrW8+_T?]8=s_.5&hH/cs,4HqqP9":cWITL_6=-A03C]&l6cQ:WJ8PHXT/3+YkZ:Y>j92.AD3>qFDJbnoVB.5NDcGsSH\Gm"pWqEb"-0KQYm%@.g,6VAmVru.N:,k7k_$'TgI.[[q^2Z'[U92_IDE)NM>qT\hf$M%SeLk%oJ`3=[mQdQW4UOPg74/oRdm.cMW3_\J_3A8P:UNjHcH&4II4tC2LD.-Z08+u@m?cgW.RR[)kV5r?rOGP8p225^GV#?h>nLCFYH@U6;UbNjpjGm*W":KURTH/AR-HZ!kR1rk=WnX']I^,c;d2W$eV`j)OH,4!TR.C93&m.I)kn&_7:F"B!nZ?h<?`cVeUUSb^/$coOc-F]cZ1ps5^.-*5fb]fiM6;rS97n?R#XVc'b",f!XePG3,Od?-%\beim6Oc"\2+@*iOX`K0OskUoT!Plc9bq5=?mLjkMOnGp5KP7]NB)?`&BG_2oVnPfG^[HH@H+8YMZL5m5gor66gEQ9-h+4e;lQX8!PrI1ctU=KmtKdC!qXOhgXl'OmZ4c)M;+bb+pH'Q&]RB&rsGJ8=?DM=sNo(=dDL!+71[HL!:gEi`$\5TeHPPHl#p(7E@W<E5q<@H+ngf(k:[:OG4a5/-7NfB_1X<Nu3Jr8NN>(Cn\E,lk3c&e!WH4Glq!j@`#c8g(0B$9*Nb#;FHmE4MlE,4hM$<(>eNcN)i6_$^k->'/E'VHsn`D\8?qs%:Q9)f[Y3SF\R'mXC*eE)')IBQn+NdTCAa1BRt"]5F!#:X$+8L_^M]hYSfp(Co$)g)Go6O0!k,,J8:A[%R-L,bD:dH/D`^)N1`pE@"A+ROUOh`'.%TIMQS4$\b$VH5GR4Ya8=<<@mVOifm*Nf0b0B2qsmi1lF8J)dCYA]YZ2W5.HKR]WIUlIU-',cgs4cf^2hRZ/W!L=168G)"Nq0(auF6oQ#'A#:AV$ZKL%$"eBbB&&S<;rW>]6KY+R$&V$JMiQA?-?<Kpm*3F<nQ9=(AOir).f7`"ZM5#r+T$8G]Ul1B?2qJA53E95W<3>_8i[1d[J+hq_J-27rEZ9U=7;):S1+R0J_)5(,RA?eS-+F>;WkL@uA[E0(>YYFs<ad7TA<MTriG'tAU<t<,EN];0G4FbkW4^i'Zd$tONY4Sp(q1f9]9)Kheh?bpn2`8W=</c#LWU:Poa24GQ3rfA!1r%TS:23P<`UPG\MUrf3LGV)SRD7a>7kFtc'OYU>8D.ZEObs"%7MAWKgZpVgB1#fQ-"b0`<]sOo3Jc=sN<qo[?PAnHen<thgI1&:>9A\+)#kE,55M/INF>\d!>\SNL?X,%jiqW]fiK*ZC0Y$l]94TT5#\7r#S/k'?E3(O(8OTZdXk.3Q<?9LlI`a(jacE*D8"W.VJg>4Va$F+)]SckKLK?fOj>kgI<fgVkTepF"od<u-u<n7U]2o<Gpf.[bGL1uo9-+[KO6D?.F6`F7"2Bn,=e'KZZ&[W]SL$\p*1*]Y?Gh_"02=(PK1gGaQfA"8a*1LO?cWQ/BL?0f$4j4[`EO=o`#]7r;[cFC^m>@#S8:<N-=P>6CF<!(>R289ufGm)gA<uQfBL$CP<+`b`@3H*>dPX")LYo50K;FFS05E_i-8$SOg(E2Q%l20r3%&JPjnc2![$:k^JF%<*g9XbW&',/B+76I`d2@L-fY)bHNDNpG&8gW0DK@i*`&LB2Kjfel>7fCqM,(V-BM<_[a8K6P_>u*.2***p_+'dkWD+@a"9"@Y,HiLI`$r;]en=53L7*L$1=W]+_QYq]U<ZLA:Y$)SYaaUPX^fKT<TrUi3.2ZGB\3"4.ILf7(u;n05#1:9(4YMXGRk8*k\rX]"G$6HjC-9Xe=Ge6U0L<Snm>P$QY!3ia;t%<QZ3##0c-9s4G^Zj,PKHsV-9[^P(-#$teMWWI4efb/-=V(>$[LE57@B[T8\$W7S9@XoI<$[XSF%^31u66Q6E+tNs54]lY='oR8Zf'UF<7):1]a/cZnMVs6\OGZo=W[j6B4tfAWX%U<9%YI.!"^eQ\L_p@5MhbO?q3LUe_d!6((P(:#l&t0\:,^<t*`(<[7hrt=12B&(#o8K>%h0\H5!W_RI"3Z7`i0:lMBC&0E`'g;HGjT2ZR3RY3uk:5nTb_#Ts0++]b3sZP2]qO(7]]Xb*5_e8_p$g[C`qE4HDcL1GgJEOCq]apYAS[]7V)m@];FtH-tlc'^;"Eci%R4SNCFiq:Ascmp@34+pd&fF,]Ot4.3=?P$uELfN'grGHAQuBOtFM.0O@VgkdRVB_?7GfbjVb6nD!M@=(6]s0-NEN'tole^[@<!@X]t46IgO6&05Tg"38g9YAONSueEaghbS^l1Ue!l0]\l/lD$fk:j'5Y53%2!_uVHQS;_$)JI,#U9OVroX,<NMj(Dkg(9%C"M,pa&`!+4_8Sr^phe6[:*bL8'NddrF6HB3jmmI8K35[*WSC'`57d.'pN7#;Y`d/4L2s4ZL67Z5og,k^Ui@SWe#oTf[>hf&p+3!6C:L83imZlMkj!+H*M8sP5G3FYkPEO$AE]F:;t\c.lS4h8e9;h]^Ms$Dp^373d/8oOom(Qj:o0L\eTpDX1\1MpMf(e:FilJ`+CefhcNsbVQPf=OD0C:`*6[5g+FT#"2C1A,0,[a(?I:!_*OM1)4N204X8'kYi+.(UHo4#-D=cFcQS$0Pb5kQ?6CIhso"+A#8s=NGnc`9.Gq[PGf5IX=0nQB\`HXD*?YAK^O!4l6?BUoiZ<Yff(1"]R`[J(c5<=r'N;~>endstream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 42.85039 785.5433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL 203.0694 0 Td (MUBEEN M) Tj T* -203.0694 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 771.5433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL 94.37365 0 Td (TECHNICAL ARTIST | UNITY \177 SHADERS \177 VFX \177 EDITOR TOOLS) Tj T* -94.37365 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 760.5433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL 137.2414 0 Td (Bengaluru, India | 9846554645 | mubeenm2005@gmail.com) Tj T* -137.2414 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 758.5433 cm
+Q
+q
+1 0 0 1 42.85039 740.5433 cm
+.121569 .227451 .372549 RG
+.121569 .227451 .372549 rg
+.8 w
+n
+125.7659 1.5 m
+198.7779 1.5 l
+202.9239 1.5 206.2779 4.854 206.2779 9 c
+206.2779 9 l
+206.2779 13.146 202.9239 16.5 198.7779 16.5 c
+125.7659 16.5 l
+121.6199 16.5 118.2659 13.146 118.2659 9 c
+118.2659 9 l
+118.2659 4.854 121.6199 1.5 125.7659 1.5 c
+h
+B*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 127.2659 6.1 Tm (View Portfolio) Tj T* ET
+1 1 1 RG
+1.3 w
+n 193.0779 6 m 196.4779 9 l S
+n 196.4779 9 m 193.0779 12 l S
+.121569 .227451 .372549 RG
+.121569 .227451 .372549 rg
+.8 w
+n
+221.7779 1.5 m
+287.7879 1.5 l
+291.9339 1.5 295.2879 4.854 295.2879 9 c
+295.2879 9 l
+295.2879 13.146 291.9339 16.5 287.7879 16.5 c
+221.7779 16.5 l
+217.6319 16.5 214.2779 13.146 214.2779 9 c
+214.2779 9 l
+214.2779 4.854 217.6319 1.5 221.7779 1.5 c
+h
+B*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 223.2779 6.1 Tm (View GitHub) Tj T* ET
+1 1 1 RG
+1.3 w
+n 282.0879 6 m 285.4879 9 l S
+n 285.4879 9 m 282.0879 12 l S
+.121569 .227451 .372549 RG
+.121569 .227451 .372549 rg
+.8 w
+n
+310.7879 1.5 m
+383.8089 1.5 l
+387.9549 1.5 391.3089 4.854 391.3089 9 c
+391.3089 9 l
+391.3089 13.146 387.9549 16.5 383.8089 16.5 c
+310.7879 16.5 l
+306.6419 16.5 303.2879 13.146 303.2879 9 c
+303.2879 9 l
+303.2879 4.854 306.6419 1.5 310.7879 1.5 c
+h
+B*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 312.2879 6.1 Tm (View LinkedIn) Tj T* ET
+1 1 1 RG
+1.3 w
+n 378.1089 6 m 381.5089 9 l S
+n 381.5089 9 m 378.1089 12 l S
+Q
+q
+1 0 0 1 42.85039 721.5433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 719.9433 cm
+q
+.6 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 509.5748 0 l S
+Q
+Q
+q
+1 0 0 1 42.85039 673.7433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 34.4 Tm /F1 8.8 Tf 10.8 TL (Early-career game developer focused on the intersection of art and programming. Experience creating Unity Editor utilities and) Tj T* (working with Unity URP, Shader Graph, shader-driven effects, Unity cameras, and performance-conscious implementation.) Tj T* (Familiar with particle/VFX workflows and basic rigging in Blender, with a C# programming foundation and experience using Maya,) Tj T* (Blender, Photoshop, and Substance 3D Painter.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 654.7433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 653.1433 cm
+q
+.6 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 509.5748 0 l S
+Q
+Q
+q
+1 0 0 1 42.85039 639.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Technical Art & Rendering:) Tj /F1 8.8 Tf ( Unity URP, Shader Graph, shader-driven effects, material setup, Unity cameras, visual debugging) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 627.5433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Unity Editor Tools:) Tj /F1 8.8 Tf ( Editor scripting, auto-save utility, custom Canvas anchor tools, workflow automation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 615.7433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (VFX:) Tj /F1 8.8 Tf ( Unity particle systems, VFX fundamentals, dissolve effects, visual-effect iteration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 603.9433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Optimization:) Tj /F1 8.8 Tf ( Object pooling, occlusion culling, MaterialPropertyBlock, runtime allocation and draw-overhead awareness) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 592.1433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (3D & Art Tools:) Tj /F1 8.8 Tf ( Maya, Blender \(basic rigging\), Photoshop, Substance 3D Painter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 580.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Programming & Workflow:) Tj /F1 8.8 Tf ( C#, Python, C++, Git, GitHub, Visual Studio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 568.5433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Unity Systems:) Tj /F1 8.8 Tf ( Input System, ScriptableObjects, animation controllers, NavMesh AI, Netcode for GameObjects, Relay, Lobby) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 556.7433 cm
+q
+BT 1 0 0 1 0 2 Tm 10.8 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Mobile & Teamwork:) Tj /F1 8.8 Tf ( Android build delivery; sole programmer in three-person jam teams, working with art and UI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 537.7433 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (SELECTED PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 536.1433 cm
+q
+.6 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 509.5748 0 l S
+Q
+Q
+q
+1 0 0 1 42.85039 521.5433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F2 8.8 Tf 11.6 TL (Doctor Guruji \227 BYOG Game Jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 510.9433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity | Narrative- and Interaction-Driven Game) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 488.8433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Developed a humor-driven game centered on a doctor-session narrative, with a narrator guiding players through short,) Tj T* -0.5 0 Td (task-based mini-games.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 466.7433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Designed interactive mini-game concepts around themes such as catching blessings, with an Indian-inspired tone and) Tj T* -0.5 0 Td (narration-led presentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 452.6433 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Unity Editor Tools \227 Auto-Save & Canvas Custom Anchors) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 442.0433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity | C# | Editor Scripting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 419.9433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Created a Unity Editor auto-save utility to reduce the risk of losing unsaved work and make the development workflow more) Tj T* -0.5 0 Td (reliable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 408.6433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td -0.050925 Tw (Created custom Canvas anchor tools to make UI anchoring and layout configuration more convenient during Unity development.) Tj T* 0 Tw -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 394.5433 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf .066667 .066667 .066667 rg (Technical Art & Rendering Experiments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 383.9433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity 6 | URP | Shader Graph) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 361.8433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Created a URP dissolve shader with adjustable dissolve threshold and edge-color treatment; iterated on shader parameters to) Tj T* -0.5 0 Td (control the transition and glow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 339.7433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Built a procedural gradient background in Shader Graph and debugged Canvas render-mode and screen-aspect-ratio behavior) Tj T* -0.5 0 Td (for UI use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 328.4433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Experimented with a retro pixelation effect using a low-resolution Render Texture workflow.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 314.3433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F2 8.8 Tf 11.6 TL (Campus 99 \227 4v4 Multiplayer FPS | Winner, College Game Jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 303.7433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity 6 | 5-day jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 292.4433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Worked as the sole programmer on a three-person team, implementing gameplay systems and multiplayer integration.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 270.3433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Used object pooling, occlusion culling, and MaterialPropertyBlock-based visuals as part of performance-conscious) Tj T* -0.5 0 Td (implementation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 259.0433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Built weapon loadouts, ADS, recoil and spread, bone-based hit detection, health/death/respawn, kill feedback, and scoring.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 244.9433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F2 8.8 Tf 11.6 TL (Active Ragdoll Physics Game) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 234.3433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity 6 | In development) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 223.0433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Developing a physics-driven character with active-ragdoll locomotion, responsive control, grabbing, and interaction systems.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 211.7433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Contribute to physics tuning and system integration in a small team.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 197.6433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F2 8.8 Tf 11.6 TL (The Last Experiment \227 Time-Travel Puzzle-Platformer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 187.0433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity | 3-day game jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 164.9433 cm
+q
+BT 1 0 0 1 2 12.8 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 12.8 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Implemented environment/platform manipulation, timeline progression, timer and level logic, player interaction, and UI/scene) Tj T* -0.5 0 Td (flow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 150.8433 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.8 Tm /F2 8.8 Tf 11.6 TL (Reverse It \227 Mobile Puzzle Game | Winner, College Game Jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 140.2433 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 2 Tm /F3 8.6 Tf 10.6 TL (Unity | Android | Mobile) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 128.9433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Sole programmer on a three-person team; implemented gameplay mechanics and touch interactions for a mobile puzzle game.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 117.6433 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (Delivered a playable build through Level 5 during a three-day game jam.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 98.64331 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 97.04331 cm
+q
+.6 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 509.5748 0 l S
+Q
+Q
+q
+1 0 0 1 42.85039 83.24331 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (ICAT Design and Media College, Bengaluru \227 BSc in Game Design and Development | Expected March 2027) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 71.94331 cm
+q
+BT 1 0 0 1 2 2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 11 2 Tm /F1 8.8 Tf 10.8 TL .5 0 Td (GDAI Student Ambassador Program, 2026\22627) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 42.85039 52.94331 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (LANGUAGES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.85039 51.34331 cm
+q
+.6 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 509.5748 0 l S
+Q
+Q
+q
+1 0 0 1 42.85039 37.54331 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2 Tm /F1 8.8 Tf 10.8 TL (English \(fluent\) | Malayalam \(native\) | Hindi \(conversational\)) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/Length 24885
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+492.2756 749.8898 64 73 re
+f*
+0.058824 0.137255 0.278431 rg
+n
+495.2756 818.1322 1.907576 1.907576 re
+f*
+n
+497.0332 818.1322 1.907576 1.907576 re
+f*
+n
+498.7908 818.1322 1.907576 1.907576 re
+f*
+n
+500.5483 818.1322 1.907576 1.907576 re
+f*
+n
+502.3059 818.1322 1.907576 1.907576 re
+f*
+n
+504.0635 818.1322 1.907576 1.907576 re
+f*
+n
+505.8211 818.1322 1.907576 1.907576 re
+f*
+n
+511.0938 818.1322 1.907576 1.907576 re
+f*
+n
+523.3968 818.1322 1.907576 1.907576 re
+f*
+n
+526.912 818.1322 1.907576 1.907576 re
+f*
+n
+528.6695 818.1322 1.907576 1.907576 re
+f*
+n
+530.4271 818.1322 1.907576 1.907576 re
+f*
+n
+532.1847 818.1322 1.907576 1.907576 re
+f*
+n
+535.6998 818.1322 1.907576 1.907576 re
+f*
+n
+540.9726 818.1322 1.907576 1.907576 re
+f*
+n
+542.7301 818.1322 1.907576 1.907576 re
+f*
+n
+544.4877 818.1322 1.907576 1.907576 re
+f*
+n
+546.2453 818.1322 1.907576 1.907576 re
+f*
+n
+548.0029 818.1322 1.907576 1.907576 re
+f*
+n
+549.7604 818.1322 1.907576 1.907576 re
+f*
+n
+551.518 818.1322 1.907576 1.907576 re
+f*
+n
+495.2756 816.3746 1.907576 1.907576 re
+f*
+n
+505.8211 816.3746 1.907576 1.907576 re
+f*
+n
+512.8514 816.3746 1.907576 1.907576 re
+f*
+n
+514.6089 816.3746 1.907576 1.907576 re
+f*
+n
+521.6392 816.3746 1.907576 1.907576 re
+f*
+n
+526.912 816.3746 1.907576 1.907576 re
+f*
+n
+530.4271 816.3746 1.907576 1.907576 re
+f*
+n
+532.1847 816.3746 1.907576 1.907576 re
+f*
+n
+540.9726 816.3746 1.907576 1.907576 re
+f*
+n
+551.518 816.3746 1.907576 1.907576 re
+f*
+n
+495.2756 814.6171 1.907576 1.907576 re
+f*
+n
+498.7908 814.6171 1.907576 1.907576 re
+f*
+n
+500.5483 814.6171 1.907576 1.907576 re
+f*
+n
+502.3059 814.6171 1.907576 1.907576 re
+f*
+n
+505.8211 814.6171 1.907576 1.907576 re
+f*
+n
+509.3362 814.6171 1.907576 1.907576 re
+f*
+n
+516.3665 814.6171 1.907576 1.907576 re
+f*
+n
+519.8817 814.6171 1.907576 1.907576 re
+f*
+n
+530.4271 814.6171 1.907576 1.907576 re
+f*
+n
+532.1847 814.6171 1.907576 1.907576 re
+f*
+n
+533.9423 814.6171 1.907576 1.907576 re
+f*
+n
+537.4574 814.6171 1.907576 1.907576 re
+f*
+n
+540.9726 814.6171 1.907576 1.907576 re
+f*
+n
+544.4877 814.6171 1.907576 1.907576 re
+f*
+n
+546.2453 814.6171 1.907576 1.907576 re
+f*
+n
+548.0029 814.6171 1.907576 1.907576 re
+f*
+n
+551.518 814.6171 1.907576 1.907576 re
+f*
+n
+495.2756 812.8595 1.907576 1.907576 re
+f*
+n
+498.7908 812.8595 1.907576 1.907576 re
+f*
+n
+500.5483 812.8595 1.907576 1.907576 re
+f*
+n
+502.3059 812.8595 1.907576 1.907576 re
+f*
+n
+505.8211 812.8595 1.907576 1.907576 re
+f*
+n
+509.3362 812.8595 1.907576 1.907576 re
+f*
+n
+511.0938 812.8595 1.907576 1.907576 re
+f*
+n
+512.8514 812.8595 1.907576 1.907576 re
+f*
+n
+521.6392 812.8595 1.907576 1.907576 re
+f*
+n
+526.912 812.8595 1.907576 1.907576 re
+f*
+n
+532.1847 812.8595 1.907576 1.907576 re
+f*
+n
+535.6998 812.8595 1.907576 1.907576 re
+f*
+n
+537.4574 812.8595 1.907576 1.907576 re
+f*
+n
+540.9726 812.8595 1.907576 1.907576 re
+f*
+n
+544.4877 812.8595 1.907576 1.907576 re
+f*
+n
+546.2453 812.8595 1.907576 1.907576 re
+f*
+n
+548.0029 812.8595 1.907576 1.907576 re
+f*
+n
+551.518 812.8595 1.907576 1.907576 re
+f*
+n
+495.2756 811.1019 1.907576 1.907576 re
+f*
+n
+498.7908 811.1019 1.907576 1.907576 re
+f*
+n
+500.5483 811.1019 1.907576 1.907576 re
+f*
+n
+502.3059 811.1019 1.907576 1.907576 re
+f*
+n
+505.8211 811.1019 1.907576 1.907576 re
+f*
+n
+509.3362 811.1019 1.907576 1.907576 re
+f*
+n
+512.8514 811.1019 1.907576 1.907576 re
+f*
+n
+519.8817 811.1019 1.907576 1.907576 re
+f*
+n
+521.6392 811.1019 1.907576 1.907576 re
+f*
+n
+523.3968 811.1019 1.907576 1.907576 re
+f*
+n
+530.4271 811.1019 1.907576 1.907576 re
+f*
+n
+533.9423 811.1019 1.907576 1.907576 re
+f*
+n
+540.9726 811.1019 1.907576 1.907576 re
+f*
+n
+544.4877 811.1019 1.907576 1.907576 re
+f*
+n
+546.2453 811.1019 1.907576 1.907576 re
+f*
+n
+548.0029 811.1019 1.907576 1.907576 re
+f*
+n
+551.518 811.1019 1.907576 1.907576 re
+f*
+n
+495.2756 809.3443 1.907576 1.907576 re
+f*
+n
+505.8211 809.3443 1.907576 1.907576 re
+f*
+n
+509.3362 809.3443 1.907576 1.907576 re
+f*
+n
+514.6089 809.3443 1.907576 1.907576 re
+f*
+n
+516.3665 809.3443 1.907576 1.907576 re
+f*
+n
+519.8817 809.3443 1.907576 1.907576 re
+f*
+n
+525.1544 809.3443 1.907576 1.907576 re
+f*
+n
+526.912 809.3443 1.907576 1.907576 re
+f*
+n
+528.6695 809.3443 1.907576 1.907576 re
+f*
+n
+532.1847 809.3443 1.907576 1.907576 re
+f*
+n
+535.6998 809.3443 1.907576 1.907576 re
+f*
+n
+537.4574 809.3443 1.907576 1.907576 re
+f*
+n
+540.9726 809.3443 1.907576 1.907576 re
+f*
+n
+551.518 809.3443 1.907576 1.907576 re
+f*
+n
+495.2756 807.5868 1.907576 1.907576 re
+f*
+n
+497.0332 807.5868 1.907576 1.907576 re
+f*
+n
+498.7908 807.5868 1.907576 1.907576 re
+f*
+n
+500.5483 807.5868 1.907576 1.907576 re
+f*
+n
+502.3059 807.5868 1.907576 1.907576 re
+f*
+n
+504.0635 807.5868 1.907576 1.907576 re
+f*
+n
+505.8211 807.5868 1.907576 1.907576 re
+f*
+n
+509.3362 807.5868 1.907576 1.907576 re
+f*
+n
+512.8514 807.5868 1.907576 1.907576 re
+f*
+n
+516.3665 807.5868 1.907576 1.907576 re
+f*
+n
+519.8817 807.5868 1.907576 1.907576 re
+f*
+n
+523.3968 807.5868 1.907576 1.907576 re
+f*
+n
+526.912 807.5868 1.907576 1.907576 re
+f*
+n
+530.4271 807.5868 1.907576 1.907576 re
+f*
+n
+533.9423 807.5868 1.907576 1.907576 re
+f*
+n
+537.4574 807.5868 1.907576 1.907576 re
+f*
+n
+540.9726 807.5868 1.907576 1.907576 re
+f*
+n
+542.7301 807.5868 1.907576 1.907576 re
+f*
+n
+544.4877 807.5868 1.907576 1.907576 re
+f*
+n
+546.2453 807.5868 1.907576 1.907576 re
+f*
+n
+548.0029 807.5868 1.907576 1.907576 re
+f*
+n
+549.7604 807.5868 1.907576 1.907576 re
+f*
+n
+551.518 807.5868 1.907576 1.907576 re
+f*
+n
+509.3362 805.8292 1.907576 1.907576 re
+f*
+n
+514.6089 805.8292 1.907576 1.907576 re
+f*
+n
+516.3665 805.8292 1.907576 1.907576 re
+f*
+n
+519.8817 805.8292 1.907576 1.907576 re
+f*
+n
+523.3968 805.8292 1.907576 1.907576 re
+f*
+n
+526.912 805.8292 1.907576 1.907576 re
+f*
+n
+528.6695 805.8292 1.907576 1.907576 re
+f*
+n
+530.4271 805.8292 1.907576 1.907576 re
+f*
+n
+532.1847 805.8292 1.907576 1.907576 re
+f*
+n
+533.9423 805.8292 1.907576 1.907576 re
+f*
+n
+535.6998 805.8292 1.907576 1.907576 re
+f*
+n
+495.2756 804.0716 1.907576 1.907576 re
+f*
+n
+498.7908 804.0716 1.907576 1.907576 re
+f*
+n
+500.5483 804.0716 1.907576 1.907576 re
+f*
+n
+502.3059 804.0716 1.907576 1.907576 re
+f*
+n
+504.0635 804.0716 1.907576 1.907576 re
+f*
+n
+505.8211 804.0716 1.907576 1.907576 re
+f*
+n
+511.0938 804.0716 1.907576 1.907576 re
+f*
+n
+518.1241 804.0716 1.907576 1.907576 re
+f*
+n
+519.8817 804.0716 1.907576 1.907576 re
+f*
+n
+525.1544 804.0716 1.907576 1.907576 re
+f*
+n
+526.912 804.0716 1.907576 1.907576 re
+f*
+n
+528.6695 804.0716 1.907576 1.907576 re
+f*
+n
+530.4271 804.0716 1.907576 1.907576 re
+f*
+n
+535.6998 804.0716 1.907576 1.907576 re
+f*
+n
+537.4574 804.0716 1.907576 1.907576 re
+f*
+n
+540.9726 804.0716 1.907576 1.907576 re
+f*
+n
+542.7301 804.0716 1.907576 1.907576 re
+f*
+n
+544.4877 804.0716 1.907576 1.907576 re
+f*
+n
+546.2453 804.0716 1.907576 1.907576 re
+f*
+n
+548.0029 804.0716 1.907576 1.907576 re
+f*
+n
+495.2756 802.314 1.907576 1.907576 re
+f*
+n
+502.3059 802.314 1.907576 1.907576 re
+f*
+n
+504.0635 802.314 1.907576 1.907576 re
+f*
+n
+511.0938 802.314 1.907576 1.907576 re
+f*
+n
+512.8514 802.314 1.907576 1.907576 re
+f*
+n
+514.6089 802.314 1.907576 1.907576 re
+f*
+n
+518.1241 802.314 1.907576 1.907576 re
+f*
+n
+523.3968 802.314 1.907576 1.907576 re
+f*
+n
+525.1544 802.314 1.907576 1.907576 re
+f*
+n
+526.912 802.314 1.907576 1.907576 re
+f*
+n
+528.6695 802.314 1.907576 1.907576 re
+f*
+n
+530.4271 802.314 1.907576 1.907576 re
+f*
+n
+533.9423 802.314 1.907576 1.907576 re
+f*
+n
+535.6998 802.314 1.907576 1.907576 re
+f*
+n
+540.9726 802.314 1.907576 1.907576 re
+f*
+n
+542.7301 802.314 1.907576 1.907576 re
+f*
+n
+546.2453 802.314 1.907576 1.907576 re
+f*
+n
+548.0029 802.314 1.907576 1.907576 re
+f*
+n
+551.518 802.314 1.907576 1.907576 re
+f*
+n
+495.2756 800.5565 1.907576 1.907576 re
+f*
+n
+498.7908 800.5565 1.907576 1.907576 re
+f*
+n
+504.0635 800.5565 1.907576 1.907576 re
+f*
+n
+505.8211 800.5565 1.907576 1.907576 re
+f*
+n
+514.6089 800.5565 1.907576 1.907576 re
+f*
+n
+516.3665 800.5565 1.907576 1.907576 re
+f*
+n
+518.1241 800.5565 1.907576 1.907576 re
+f*
+n
+519.8817 800.5565 1.907576 1.907576 re
+f*
+n
+521.6392 800.5565 1.907576 1.907576 re
+f*
+n
+523.3968 800.5565 1.907576 1.907576 re
+f*
+n
+525.1544 800.5565 1.907576 1.907576 re
+f*
+n
+533.9423 800.5565 1.907576 1.907576 re
+f*
+n
+544.4877 800.5565 1.907576 1.907576 re
+f*
+n
+548.0029 800.5565 1.907576 1.907576 re
+f*
+n
+549.7604 800.5565 1.907576 1.907576 re
+f*
+n
+495.2756 798.7989 1.907576 1.907576 re
+f*
+n
+502.3059 798.7989 1.907576 1.907576 re
+f*
+n
+512.8514 798.7989 1.907576 1.907576 re
+f*
+n
+514.6089 798.7989 1.907576 1.907576 re
+f*
+n
+518.1241 798.7989 1.907576 1.907576 re
+f*
+n
+521.6392 798.7989 1.907576 1.907576 re
+f*
+n
+523.3968 798.7989 1.907576 1.907576 re
+f*
+n
+525.1544 798.7989 1.907576 1.907576 re
+f*
+n
+526.912 798.7989 1.907576 1.907576 re
+f*
+n
+537.4574 798.7989 1.907576 1.907576 re
+f*
+n
+540.9726 798.7989 1.907576 1.907576 re
+f*
+n
+544.4877 798.7989 1.907576 1.907576 re
+f*
+n
+546.2453 798.7989 1.907576 1.907576 re
+f*
+n
+548.0029 798.7989 1.907576 1.907576 re
+f*
+n
+551.518 798.7989 1.907576 1.907576 re
+f*
+n
+495.2756 797.0413 1.907576 1.907576 re
+f*
+n
+497.0332 797.0413 1.907576 1.907576 re
+f*
+n
+498.7908 797.0413 1.907576 1.907576 re
+f*
+n
+500.5483 797.0413 1.907576 1.907576 re
+f*
+n
+505.8211 797.0413 1.907576 1.907576 re
+f*
+n
+511.0938 797.0413 1.907576 1.907576 re
+f*
+n
+516.3665 797.0413 1.907576 1.907576 re
+f*
+n
+519.8817 797.0413 1.907576 1.907576 re
+f*
+n
+521.6392 797.0413 1.907576 1.907576 re
+f*
+n
+523.3968 797.0413 1.907576 1.907576 re
+f*
+n
+528.6695 797.0413 1.907576 1.907576 re
+f*
+n
+530.4271 797.0413 1.907576 1.907576 re
+f*
+n
+532.1847 797.0413 1.907576 1.907576 re
+f*
+n
+533.9423 797.0413 1.907576 1.907576 re
+f*
+n
+535.6998 797.0413 1.907576 1.907576 re
+f*
+n
+537.4574 797.0413 1.907576 1.907576 re
+f*
+n
+542.7301 797.0413 1.907576 1.907576 re
+f*
+n
+544.4877 797.0413 1.907576 1.907576 re
+f*
+n
+546.2453 797.0413 1.907576 1.907576 re
+f*
+n
+549.7604 797.0413 1.907576 1.907576 re
+f*
+n
+551.518 797.0413 1.907576 1.907576 re
+f*
+n
+495.2756 795.2837 1.907576 1.907576 re
+f*
+n
+498.7908 795.2837 1.907576 1.907576 re
+f*
+n
+504.0635 795.2837 1.907576 1.907576 re
+f*
+n
+507.5786 795.2837 1.907576 1.907576 re
+f*
+n
+511.0938 795.2837 1.907576 1.907576 re
+f*
+n
+512.8514 795.2837 1.907576 1.907576 re
+f*
+n
+521.6392 795.2837 1.907576 1.907576 re
+f*
+n
+525.1544 795.2837 1.907576 1.907576 re
+f*
+n
+526.912 795.2837 1.907576 1.907576 re
+f*
+n
+532.1847 795.2837 1.907576 1.907576 re
+f*
+n
+537.4574 795.2837 1.907576 1.907576 re
+f*
+n
+540.9726 795.2837 1.907576 1.907576 re
+f*
+n
+546.2453 795.2837 1.907576 1.907576 re
+f*
+n
+548.0029 795.2837 1.907576 1.907576 re
+f*
+n
+549.7604 795.2837 1.907576 1.907576 re
+f*
+n
+551.518 795.2837 1.907576 1.907576 re
+f*
+n
+497.0332 793.5262 1.907576 1.907576 re
+f*
+n
+498.7908 793.5262 1.907576 1.907576 re
+f*
+n
+500.5483 793.5262 1.907576 1.907576 re
+f*
+n
+502.3059 793.5262 1.907576 1.907576 re
+f*
+n
+505.8211 793.5262 1.907576 1.907576 re
+f*
+n
+509.3362 793.5262 1.907576 1.907576 re
+f*
+n
+512.8514 793.5262 1.907576 1.907576 re
+f*
+n
+514.6089 793.5262 1.907576 1.907576 re
+f*
+n
+516.3665 793.5262 1.907576 1.907576 re
+f*
+n
+518.1241 793.5262 1.907576 1.907576 re
+f*
+n
+519.8817 793.5262 1.907576 1.907576 re
+f*
+n
+521.6392 793.5262 1.907576 1.907576 re
+f*
+n
+523.3968 793.5262 1.907576 1.907576 re
+f*
+n
+525.1544 793.5262 1.907576 1.907576 re
+f*
+n
+530.4271 793.5262 1.907576 1.907576 re
+f*
+n
+539.215 793.5262 1.907576 1.907576 re
+f*
+n
+540.9726 793.5262 1.907576 1.907576 re
+f*
+n
+546.2453 793.5262 1.907576 1.907576 re
+f*
+n
+549.7604 793.5262 1.907576 1.907576 re
+f*
+n
+497.0332 791.7686 1.907576 1.907576 re
+f*
+n
+509.3362 791.7686 1.907576 1.907576 re
+f*
+n
+512.8514 791.7686 1.907576 1.907576 re
+f*
+n
+514.6089 791.7686 1.907576 1.907576 re
+f*
+n
+518.1241 791.7686 1.907576 1.907576 re
+f*
+n
+519.8817 791.7686 1.907576 1.907576 re
+f*
+n
+521.6392 791.7686 1.907576 1.907576 re
+f*
+n
+526.912 791.7686 1.907576 1.907576 re
+f*
+n
+532.1847 791.7686 1.907576 1.907576 re
+f*
+n
+535.6998 791.7686 1.907576 1.907576 re
+f*
+n
+539.215 791.7686 1.907576 1.907576 re
+f*
+n
+540.9726 791.7686 1.907576 1.907576 re
+f*
+n
+546.2453 791.7686 1.907576 1.907576 re
+f*
+n
+548.0029 791.7686 1.907576 1.907576 re
+f*
+n
+498.7908 790.011 1.907576 1.907576 re
+f*
+n
+502.3059 790.011 1.907576 1.907576 re
+f*
+n
+505.8211 790.011 1.907576 1.907576 re
+f*
+n
+511.0938 790.011 1.907576 1.907576 re
+f*
+n
+514.6089 790.011 1.907576 1.907576 re
+f*
+n
+518.1241 790.011 1.907576 1.907576 re
+f*
+n
+521.6392 790.011 1.907576 1.907576 re
+f*
+n
+523.3968 790.011 1.907576 1.907576 re
+f*
+n
+525.1544 790.011 1.907576 1.907576 re
+f*
+n
+535.6998 790.011 1.907576 1.907576 re
+f*
+n
+537.4574 790.011 1.907576 1.907576 re
+f*
+n
+539.215 790.011 1.907576 1.907576 re
+f*
+n
+542.7301 790.011 1.907576 1.907576 re
+f*
+n
+544.4877 790.011 1.907576 1.907576 re
+f*
+n
+551.518 790.011 1.907576 1.907576 re
+f*
+n
+497.0332 788.2534 1.907576 1.907576 re
+f*
+n
+502.3059 788.2534 1.907576 1.907576 re
+f*
+n
+511.0938 788.2534 1.907576 1.907576 re
+f*
+n
+512.8514 788.2534 1.907576 1.907576 re
+f*
+n
+518.1241 788.2534 1.907576 1.907576 re
+f*
+n
+523.3968 788.2534 1.907576 1.907576 re
+f*
+n
+526.912 788.2534 1.907576 1.907576 re
+f*
+n
+528.6695 788.2534 1.907576 1.907576 re
+f*
+n
+530.4271 788.2534 1.907576 1.907576 re
+f*
+n
+532.1847 788.2534 1.907576 1.907576 re
+f*
+n
+535.6998 788.2534 1.907576 1.907576 re
+f*
+n
+540.9726 788.2534 1.907576 1.907576 re
+f*
+n
+542.7301 788.2534 1.907576 1.907576 re
+f*
+n
+546.2453 788.2534 1.907576 1.907576 re
+f*
+n
+548.0029 788.2534 1.907576 1.907576 re
+f*
+n
+551.518 788.2534 1.907576 1.907576 re
+f*
+n
+497.0332 786.4959 1.907576 1.907576 re
+f*
+n
+505.8211 786.4959 1.907576 1.907576 re
+f*
+n
+507.5786 786.4959 1.907576 1.907576 re
+f*
+n
+509.3362 786.4959 1.907576 1.907576 re
+f*
+n
+511.0938 786.4959 1.907576 1.907576 re
+f*
+n
+512.8514 786.4959 1.907576 1.907576 re
+f*
+n
+516.3665 786.4959 1.907576 1.907576 re
+f*
+n
+519.8817 786.4959 1.907576 1.907576 re
+f*
+n
+521.6392 786.4959 1.907576 1.907576 re
+f*
+n
+523.3968 786.4959 1.907576 1.907576 re
+f*
+n
+526.912 786.4959 1.907576 1.907576 re
+f*
+n
+532.1847 786.4959 1.907576 1.907576 re
+f*
+n
+537.4574 786.4959 1.907576 1.907576 re
+f*
+n
+539.215 786.4959 1.907576 1.907576 re
+f*
+n
+540.9726 786.4959 1.907576 1.907576 re
+f*
+n
+542.7301 786.4959 1.907576 1.907576 re
+f*
+n
+544.4877 786.4959 1.907576 1.907576 re
+f*
+n
+548.0029 786.4959 1.907576 1.907576 re
+f*
+n
+495.2756 784.7383 1.907576 1.907576 re
+f*
+n
+498.7908 784.7383 1.907576 1.907576 re
+f*
+n
+502.3059 784.7383 1.907576 1.907576 re
+f*
+n
+504.0635 784.7383 1.907576 1.907576 re
+f*
+n
+507.5786 784.7383 1.907576 1.907576 re
+f*
+n
+509.3362 784.7383 1.907576 1.907576 re
+f*
+n
+512.8514 784.7383 1.907576 1.907576 re
+f*
+n
+514.6089 784.7383 1.907576 1.907576 re
+f*
+n
+518.1241 784.7383 1.907576 1.907576 re
+f*
+n
+519.8817 784.7383 1.907576 1.907576 re
+f*
+n
+521.6392 784.7383 1.907576 1.907576 re
+f*
+n
+523.3968 784.7383 1.907576 1.907576 re
+f*
+n
+530.4271 784.7383 1.907576 1.907576 re
+f*
+n
+532.1847 784.7383 1.907576 1.907576 re
+f*
+n
+533.9423 784.7383 1.907576 1.907576 re
+f*
+n
+535.6998 784.7383 1.907576 1.907576 re
+f*
+n
+537.4574 784.7383 1.907576 1.907576 re
+f*
+n
+540.9726 784.7383 1.907576 1.907576 re
+f*
+n
+542.7301 784.7383 1.907576 1.907576 re
+f*
+n
+544.4877 784.7383 1.907576 1.907576 re
+f*
+n
+546.2453 784.7383 1.907576 1.907576 re
+f*
+n
+548.0029 784.7383 1.907576 1.907576 re
+f*
+n
+551.518 784.7383 1.907576 1.907576 re
+f*
+n
+497.0332 782.9807 1.907576 1.907576 re
+f*
+n
+505.8211 782.9807 1.907576 1.907576 re
+f*
+n
+507.5786 782.9807 1.907576 1.907576 re
+f*
+n
+514.6089 782.9807 1.907576 1.907576 re
+f*
+n
+518.1241 782.9807 1.907576 1.907576 re
+f*
+n
+526.912 782.9807 1.907576 1.907576 re
+f*
+n
+532.1847 782.9807 1.907576 1.907576 re
+f*
+n
+537.4574 782.9807 1.907576 1.907576 re
+f*
+n
+539.215 782.9807 1.907576 1.907576 re
+f*
+n
+544.4877 782.9807 1.907576 1.907576 re
+f*
+n
+546.2453 782.9807 1.907576 1.907576 re
+f*
+n
+549.7604 782.9807 1.907576 1.907576 re
+f*
+n
+551.518 782.9807 1.907576 1.907576 re
+f*
+n
+495.2756 781.2231 1.907576 1.907576 re
+f*
+n
+497.0332 781.2231 1.907576 1.907576 re
+f*
+n
+504.0635 781.2231 1.907576 1.907576 re
+f*
+n
+512.8514 781.2231 1.907576 1.907576 re
+f*
+n
+516.3665 781.2231 1.907576 1.907576 re
+f*
+n
+518.1241 781.2231 1.907576 1.907576 re
+f*
+n
+521.6392 781.2231 1.907576 1.907576 re
+f*
+n
+523.3968 781.2231 1.907576 1.907576 re
+f*
+n
+525.1544 781.2231 1.907576 1.907576 re
+f*
+n
+530.4271 781.2231 1.907576 1.907576 re
+f*
+n
+533.9423 781.2231 1.907576 1.907576 re
+f*
+n
+535.6998 781.2231 1.907576 1.907576 re
+f*
+n
+537.4574 781.2231 1.907576 1.907576 re
+f*
+n
+540.9726 781.2231 1.907576 1.907576 re
+f*
+n
+551.518 781.2231 1.907576 1.907576 re
+f*
+n
+495.2756 779.4656 1.907576 1.907576 re
+f*
+n
+498.7908 779.4656 1.907576 1.907576 re
+f*
+n
+500.5483 779.4656 1.907576 1.907576 re
+f*
+n
+505.8211 779.4656 1.907576 1.907576 re
+f*
+n
+509.3362 779.4656 1.907576 1.907576 re
+f*
+n
+526.912 779.4656 1.907576 1.907576 re
+f*
+n
+528.6695 779.4656 1.907576 1.907576 re
+f*
+n
+533.9423 779.4656 1.907576 1.907576 re
+f*
+n
+539.215 779.4656 1.907576 1.907576 re
+f*
+n
+540.9726 779.4656 1.907576 1.907576 re
+f*
+n
+542.7301 779.4656 1.907576 1.907576 re
+f*
+n
+546.2453 779.4656 1.907576 1.907576 re
+f*
+n
+548.0029 779.4656 1.907576 1.907576 re
+f*
+n
+549.7604 779.4656 1.907576 1.907576 re
+f*
+n
+495.2756 777.708 1.907576 1.907576 re
+f*
+n
+498.7908 777.708 1.907576 1.907576 re
+f*
+n
+502.3059 777.708 1.907576 1.907576 re
+f*
+n
+512.8514 777.708 1.907576 1.907576 re
+f*
+n
+523.3968 777.708 1.907576 1.907576 re
+f*
+n
+528.6695 777.708 1.907576 1.907576 re
+f*
+n
+530.4271 777.708 1.907576 1.907576 re
+f*
+n
+532.1847 777.708 1.907576 1.907576 re
+f*
+n
+535.6998 777.708 1.907576 1.907576 re
+f*
+n
+539.215 777.708 1.907576 1.907576 re
+f*
+n
+542.7301 777.708 1.907576 1.907576 re
+f*
+n
+544.4877 777.708 1.907576 1.907576 re
+f*
+n
+546.2453 777.708 1.907576 1.907576 re
+f*
+n
+548.0029 777.708 1.907576 1.907576 re
+f*
+n
+549.7604 777.708 1.907576 1.907576 re
+f*
+n
+551.518 777.708 1.907576 1.907576 re
+f*
+n
+495.2756 775.9504 1.907576 1.907576 re
+f*
+n
+500.5483 775.9504 1.907576 1.907576 re
+f*
+n
+502.3059 775.9504 1.907576 1.907576 re
+f*
+n
+505.8211 775.9504 1.907576 1.907576 re
+f*
+n
+509.3362 775.9504 1.907576 1.907576 re
+f*
+n
+518.1241 775.9504 1.907576 1.907576 re
+f*
+n
+519.8817 775.9504 1.907576 1.907576 re
+f*
+n
+525.1544 775.9504 1.907576 1.907576 re
+f*
+n
+528.6695 775.9504 1.907576 1.907576 re
+f*
+n
+530.4271 775.9504 1.907576 1.907576 re
+f*
+n
+533.9423 775.9504 1.907576 1.907576 re
+f*
+n
+535.6998 775.9504 1.907576 1.907576 re
+f*
+n
+537.4574 775.9504 1.907576 1.907576 re
+f*
+n
+539.215 775.9504 1.907576 1.907576 re
+f*
+n
+540.9726 775.9504 1.907576 1.907576 re
+f*
+n
+542.7301 775.9504 1.907576 1.907576 re
+f*
+n
+544.4877 775.9504 1.907576 1.907576 re
+f*
+n
+546.2453 775.9504 1.907576 1.907576 re
+f*
+n
+551.518 775.9504 1.907576 1.907576 re
+f*
+n
+509.3362 774.1928 1.907576 1.907576 re
+f*
+n
+512.8514 774.1928 1.907576 1.907576 re
+f*
+n
+516.3665 774.1928 1.907576 1.907576 re
+f*
+n
+518.1241 774.1928 1.907576 1.907576 re
+f*
+n
+519.8817 774.1928 1.907576 1.907576 re
+f*
+n
+523.3968 774.1928 1.907576 1.907576 re
+f*
+n
+525.1544 774.1928 1.907576 1.907576 re
+f*
+n
+526.912 774.1928 1.907576 1.907576 re
+f*
+n
+528.6695 774.1928 1.907576 1.907576 re
+f*
+n
+530.4271 774.1928 1.907576 1.907576 re
+f*
+n
+537.4574 774.1928 1.907576 1.907576 re
+f*
+n
+544.4877 774.1928 1.907576 1.907576 re
+f*
+n
+548.0029 774.1928 1.907576 1.907576 re
+f*
+n
+551.518 774.1928 1.907576 1.907576 re
+f*
+n
+495.2756 772.4353 1.907576 1.907576 re
+f*
+n
+497.0332 772.4353 1.907576 1.907576 re
+f*
+n
+498.7908 772.4353 1.907576 1.907576 re
+f*
+n
+500.5483 772.4353 1.907576 1.907576 re
+f*
+n
+502.3059 772.4353 1.907576 1.907576 re
+f*
+n
+504.0635 772.4353 1.907576 1.907576 re
+f*
+n
+505.8211 772.4353 1.907576 1.907576 re
+f*
+n
+512.8514 772.4353 1.907576 1.907576 re
+f*
+n
+514.6089 772.4353 1.907576 1.907576 re
+f*
+n
+518.1241 772.4353 1.907576 1.907576 re
+f*
+n
+519.8817 772.4353 1.907576 1.907576 re
+f*
+n
+521.6392 772.4353 1.907576 1.907576 re
+f*
+n
+523.3968 772.4353 1.907576 1.907576 re
+f*
+n
+525.1544 772.4353 1.907576 1.907576 re
+f*
+n
+530.4271 772.4353 1.907576 1.907576 re
+f*
+n
+533.9423 772.4353 1.907576 1.907576 re
+f*
+n
+535.6998 772.4353 1.907576 1.907576 re
+f*
+n
+537.4574 772.4353 1.907576 1.907576 re
+f*
+n
+540.9726 772.4353 1.907576 1.907576 re
+f*
+n
+544.4877 772.4353 1.907576 1.907576 re
+f*
+n
+548.0029 772.4353 1.907576 1.907576 re
+f*
+n
+549.7604 772.4353 1.907576 1.907576 re
+f*
+n
+495.2756 770.6777 1.907576 1.907576 re
+f*
+n
+505.8211 770.6777 1.907576 1.907576 re
+f*
+n
+509.3362 770.6777 1.907576 1.907576 re
+f*
+n
+512.8514 770.6777 1.907576 1.907576 re
+f*
+n
+514.6089 770.6777 1.907576 1.907576 re
+f*
+n
+523.3968 770.6777 1.907576 1.907576 re
+f*
+n
+525.1544 770.6777 1.907576 1.907576 re
+f*
+n
+526.912 770.6777 1.907576 1.907576 re
+f*
+n
+535.6998 770.6777 1.907576 1.907576 re
+f*
+n
+537.4574 770.6777 1.907576 1.907576 re
+f*
+n
+544.4877 770.6777 1.907576 1.907576 re
+f*
+n
+546.2453 770.6777 1.907576 1.907576 re
+f*
+n
+548.0029 770.6777 1.907576 1.907576 re
+f*
+n
+549.7604 770.6777 1.907576 1.907576 re
+f*
+n
+495.2756 768.9201 1.907576 1.907576 re
+f*
+n
+498.7908 768.9201 1.907576 1.907576 re
+f*
+n
+500.5483 768.9201 1.907576 1.907576 re
+f*
+n
+502.3059 768.9201 1.907576 1.907576 re
+f*
+n
+505.8211 768.9201 1.907576 1.907576 re
+f*
+n
+509.3362 768.9201 1.907576 1.907576 re
+f*
+n
+511.0938 768.9201 1.907576 1.907576 re
+f*
+n
+512.8514 768.9201 1.907576 1.907576 re
+f*
+n
+514.6089 768.9201 1.907576 1.907576 re
+f*
+n
+523.3968 768.9201 1.907576 1.907576 re
+f*
+n
+528.6695 768.9201 1.907576 1.907576 re
+f*
+n
+530.4271 768.9201 1.907576 1.907576 re
+f*
+n
+532.1847 768.9201 1.907576 1.907576 re
+f*
+n
+533.9423 768.9201 1.907576 1.907576 re
+f*
+n
+537.4574 768.9201 1.907576 1.907576 re
+f*
+n
+539.215 768.9201 1.907576 1.907576 re
+f*
+n
+540.9726 768.9201 1.907576 1.907576 re
+f*
+n
+542.7301 768.9201 1.907576 1.907576 re
+f*
+n
+544.4877 768.9201 1.907576 1.907576 re
+f*
+n
+546.2453 768.9201 1.907576 1.907576 re
+f*
+n
+549.7604 768.9201 1.907576 1.907576 re
+f*
+n
+495.2756 767.1625 1.907576 1.907576 re
+f*
+n
+498.7908 767.1625 1.907576 1.907576 re
+f*
+n
+500.5483 767.1625 1.907576 1.907576 re
+f*
+n
+502.3059 767.1625 1.907576 1.907576 re
+f*
+n
+505.8211 767.1625 1.907576 1.907576 re
+f*
+n
+509.3362 767.1625 1.907576 1.907576 re
+f*
+n
+511.0938 767.1625 1.907576 1.907576 re
+f*
+n
+512.8514 767.1625 1.907576 1.907576 re
+f*
+n
+514.6089 767.1625 1.907576 1.907576 re
+f*
+n
+521.6392 767.1625 1.907576 1.907576 re
+f*
+n
+525.1544 767.1625 1.907576 1.907576 re
+f*
+n
+526.912 767.1625 1.907576 1.907576 re
+f*
+n
+532.1847 767.1625 1.907576 1.907576 re
+f*
+n
+535.6998 767.1625 1.907576 1.907576 re
+f*
+n
+537.4574 767.1625 1.907576 1.907576 re
+f*
+n
+539.215 767.1625 1.907576 1.907576 re
+f*
+n
+544.4877 767.1625 1.907576 1.907576 re
+f*
+n
+546.2453 767.1625 1.907576 1.907576 re
+f*
+n
+548.0029 767.1625 1.907576 1.907576 re
+f*
+n
+551.518 767.1625 1.907576 1.907576 re
+f*
+n
+495.2756 765.405 1.907576 1.907576 re
+f*
+n
+498.7908 765.405 1.907576 1.907576 re
+f*
+n
+500.5483 765.405 1.907576 1.907576 re
+f*
+n
+502.3059 765.405 1.907576 1.907576 re
+f*
+n
+505.8211 765.405 1.907576 1.907576 re
+f*
+n
+509.3362 765.405 1.907576 1.907576 re
+f*
+n
+511.0938 765.405 1.907576 1.907576 re
+f*
+n
+512.8514 765.405 1.907576 1.907576 re
+f*
+n
+514.6089 765.405 1.907576 1.907576 re
+f*
+n
+516.3665 765.405 1.907576 1.907576 re
+f*
+n
+518.1241 765.405 1.907576 1.907576 re
+f*
+n
+519.8817 765.405 1.907576 1.907576 re
+f*
+n
+521.6392 765.405 1.907576 1.907576 re
+f*
+n
+523.3968 765.405 1.907576 1.907576 re
+f*
+n
+525.1544 765.405 1.907576 1.907576 re
+f*
+n
+530.4271 765.405 1.907576 1.907576 re
+f*
+n
+533.9423 765.405 1.907576 1.907576 re
+f*
+n
+535.6998 765.405 1.907576 1.907576 re
+f*
+n
+537.4574 765.405 1.907576 1.907576 re
+f*
+n
+539.215 765.405 1.907576 1.907576 re
+f*
+n
+540.9726 765.405 1.907576 1.907576 re
+f*
+n
+542.7301 765.405 1.907576 1.907576 re
+f*
+n
+548.0029 765.405 1.907576 1.907576 re
+f*
+n
+495.2756 763.6474 1.907576 1.907576 re
+f*
+n
+505.8211 763.6474 1.907576 1.907576 re
+f*
+n
+514.6089 763.6474 1.907576 1.907576 re
+f*
+n
+519.8817 763.6474 1.907576 1.907576 re
+f*
+n
+521.6392 763.6474 1.907576 1.907576 re
+f*
+n
+532.1847 763.6474 1.907576 1.907576 re
+f*
+n
+533.9423 763.6474 1.907576 1.907576 re
+f*
+n
+540.9726 763.6474 1.907576 1.907576 re
+f*
+n
+544.4877 763.6474 1.907576 1.907576 re
+f*
+n
+546.2453 763.6474 1.907576 1.907576 re
+f*
+n
+548.0029 763.6474 1.907576 1.907576 re
+f*
+n
+495.2756 761.8898 1.907576 1.907576 re
+f*
+n
+497.0332 761.8898 1.907576 1.907576 re
+f*
+n
+498.7908 761.8898 1.907576 1.907576 re
+f*
+n
+500.5483 761.8898 1.907576 1.907576 re
+f*
+n
+502.3059 761.8898 1.907576 1.907576 re
+f*
+n
+504.0635 761.8898 1.907576 1.907576 re
+f*
+n
+505.8211 761.8898 1.907576 1.907576 re
+f*
+n
+509.3362 761.8898 1.907576 1.907576 re
+f*
+n
+511.0938 761.8898 1.907576 1.907576 re
+f*
+n
+518.1241 761.8898 1.907576 1.907576 re
+f*
+n
+521.6392 761.8898 1.907576 1.907576 re
+f*
+n
+525.1544 761.8898 1.907576 1.907576 re
+f*
+n
+526.912 761.8898 1.907576 1.907576 re
+f*
+n
+533.9423 761.8898 1.907576 1.907576 re
+f*
+n
+535.6998 761.8898 1.907576 1.907576 re
+f*
+n
+537.4574 761.8898 1.907576 1.907576 re
+f*
+n
+539.215 761.8898 1.907576 1.907576 re
+f*
+n
+542.7301 761.8898 1.907576 1.907576 re
+f*
+n
+549.7604 761.8898 1.907576 1.907576 re
+f*
+BT
+/F2-0 5.5 Tf
+6.6 TL
+ET
+BT
+1 0 0 1 493.1071 753.8898 Tm
+(SCAN FOR PORTFOLIO) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 xref
-0 13
+0 19
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000555 00000 n 
-0000000733 00000 n 
-0000000932 00000 n 
-0000001047 00000 n 
-0000001282 00000 n 
-0000001351 00000 n 
-0000001648 00000 n 
-0000001708 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000179 00000 n 
+0000000418 00000 n 
+0000000451 00000 n 
+0000000528 00000 n 
+0000000635 00000 n 
+0000000747 00000 n 
+0000000862 00000 n 
+0000000884 00000 n 
+0000001133 00000 n 
+0000001327 00000 n 
+0000001557 00000 n 
+0000001665 00000 n 
+0000001778 00000 n 
+0000002010 00000 n 
+0000015386 00000 n 
 trailer
 <<
-/ID 
-[<4c74f870d74f7764374f53075d290e61><4c74f870d74f7764374f53075d290e61>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 10 0 R
-/Root 9 0 R
-/Size 13
+/Size 19
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-5829
+40325
 %%EOF
