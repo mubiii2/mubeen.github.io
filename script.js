@@ -290,6 +290,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     targetDetail.hidden = false;
 
+    // Warm up video metadata on-demand only for the opened project for instant playback
+    const detailVideos = targetDetail.querySelectorAll('video');
+    detailVideos.forEach(v => {
+      if (v.preload === 'none') {
+        v.preload = 'metadata';
+        try {
+          if (v.readyState === 0) v.load();
+        } catch (e) {}
+      }
+    });
+
     if (updateHistory) {
       navigateTo(`#work/${targetId}`);
     }

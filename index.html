@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=2.4">
+  <link rel="stylesheet" href="style.css?v=2.5">
 </head>
 <body>
 
@@ -167,7 +167,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/reverse-it-poster.jpg" alt="Reverse It Game Poster" class="card-thumb-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <img src="assets/images/reverse-it-poster.webp" alt="Reverse It Game Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/reverse-it-poster.jpg'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -222,7 +222,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/Campus_99_thumb.png" alt="Campus 99 Poster" class="card-thumb-img" onerror="this.src='assets/images/Campus_99 thum.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
+                <img src="assets/images/campus-99-thumb.webp" alt="Campus 99 Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/Campus_99_thumb.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -277,7 +277,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/Doctor_Guruji_thumbnail.png" alt="Doctor Guruji Poster" class="card-thumb-img" onerror="this.src='assets/images/Doctor Guruji thumbnail.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
+                <img src="assets/images/doctor-guruji-thumb.webp" alt="Doctor Guruji Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/Doctor_Guruji_thumbnail.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -332,7 +332,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/Last_experiment.png" alt="The Last Experiment Poster" class="card-thumb-img" onerror="this.src='assets/images/Last experiment.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
+                <img src="assets/images/last-experiment-thumb.webp" alt="The Last Experiment Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/Last_experiment.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -387,7 +387,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/Maskout.png" alt="Maskout Game Poster" class="card-thumb-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <img src="assets/images/maskout-thumb.webp" alt="Maskout Game Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/Maskout.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -442,7 +442,7 @@
               
               <!-- Thumbnail & Badges Container -->
               <div class="card-thumb-wrap">
-                <img src="assets/images/Pop_It.png" alt="POP IT! Game Poster" class="card-thumb-img" onerror="this.src='assets/images/pop-it.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
+                <img src="assets/images/pop-it-thumb.webp" alt="POP IT! Game Poster" class="card-thumb-img" decoding="async" onerror="this.src='assets/images/Pop_It.png'; this.onerror=function(){this.style.display='none'; this.nextElementSibling.style.display='flex';};">
                 
                 <!-- Fallback artwork when image isn't loaded yet -->
                 <div class="card-thumb-fallback">
@@ -548,9 +548,8 @@
             <!-- Media Showcase Container -->
             <div class="p-media-showcase">
               <div class="video-wrapper">
-                <video class="p-video" controls playsinline poster="assets/images/reverse-it-poster.jpg" preload="none">
+                <video class="p-video" controls playsinline poster="assets/images/reverse-it-poster.webp" preload="none">
                   <source src="assets/videos/Reverse It.mp4" type="video/mp4">
-                  <source src="assets/videos/reverse-it-gameplay.mp4" type="video/mp4">
                   <p>Your browser doesn't support HTML5 video.</p>
                 </video>
                 <div class="media-hint-bar">
@@ -695,9 +694,8 @@
             <!-- Media Showcase Container -->
             <div class="p-media-showcase">
               <div class="video-wrapper">
-                <video class="p-video" controls playsinline poster="assets/images/Campus_99_thumb.png" preload="none">
+                <video class="p-video" controls playsinline poster="assets/images/campus-99-thumb.webp" preload="none">
                   <source src="assets/videos/Campus_99.mp4" type="video/mp4">
-                  <source src="assets/videos/campus99-gameplay.mp4" type="video/mp4">
                   <p>Your browser doesn't support HTML5 video.</p>
                 </video>
                 <div class="media-hint-bar">
@@ -842,10 +840,8 @@
             <!-- Media Showcase Container -->
             <div class="p-media-showcase">
               <div class="video-wrapper">
-                <video class="p-video" controls playsinline poster="assets/images/Doctor_Guruji_thumbnail.png" preload="none">
+                <video class="p-video" controls playsinline poster="assets/images/doctor-guruji-thumb.webp" preload="none">
                   <source src="assets/videos/Dr Guruji.mp4" type="video/mp4">
-                  <source src="assets/videos/Doctor Guruji.mp4" type="video/mp4">
-                  <source src="assets/videos/doctor-guruji.mp4" type="video/mp4">
                   <p>Your browser doesn't support HTML5 video.</p>
                 </video>
                 <div class="media-hint-bar">
@@ -1159,9 +1155,8 @@
             <!-- Media Showcase Container -->
             <div class="p-media-showcase">
               <div class="video-wrapper">
-                <video class="p-video" controls playsinline poster="assets/images/Maskout.png" preload="none">
+                <video class="p-video" controls playsinline poster="assets/images/maskout-thumb.webp" preload="none">
                   <source src="assets/videos/Maskout.mp4" type="video/mp4">
-                  <source src="assets/videos/maskout.mp4" type="video/mp4">
                   <p>Your browser doesn't support HTML5 video.</p>
                 </video>
                 <div class="media-hint-bar">
@@ -1327,7 +1322,7 @@
                 
                 <!-- Static Poster / Preview Launcher State -->
                 <div class="webgl-launcher-poster" id="popitLauncherPoster">
-                  <img src="assets/images/Pop_It.png" alt="POP IT! Gameplay Interface &amp; Slash Spline Mechanics" class="p-video" onerror="this.src='assets/images/pop-it.png';">
+                  <img src="assets/images/pop-it-thumb.webp" alt="POP IT! Gameplay Interface &amp; Slash Spline Mechanics" class="p-video" loading="lazy" decoding="async" onerror="this.src='assets/images/Pop_It.png';">
                   <div class="webgl-play-overlay">
                     <button type="button" class="webgl-launch-btn" id="launchPopitBtn" aria-label="Play POP IT! right inside portfolio">
                       <span class="launch-play-icon">
@@ -2268,6 +2263,6 @@
   </section>
 
   <!-- JavaScript -->
-  <script src="script.js?v=2.4"></script>
+  <script src="script.js?v=2.5"></script>
 </body>
 </html>
