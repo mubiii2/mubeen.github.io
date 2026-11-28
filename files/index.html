@@ -66,9 +66,9 @@
             <span class="header-contact-text">GITHUB</span>
           </a>
         </div>
-        <a href="resume.pdf" target="_blank" rel="noopener" class="header-link">
+        <a href="#resume" class="header-link" id="headerResumeLink">
           <span>RÉSUMÉ</span>
-          <span class="arrow-up" aria-hidden="true">↗</span>
+          <span class="arrow-up" aria-hidden="true">&rarr;</span>
         </a>
       </div>
     </header>
@@ -80,7 +80,7 @@
         <!-- Title & Subtitle block -->
         <div class="hub-header">
           <h1 class="hub-title">MUBEEN M<span class="dot-accent">.</span></h1>
-          <p class="hub-role">GAME DEVELOPER / TECHNICAL ARTIST</p>
+          <p class="hub-role">TECHNICAL ARTIST &bull; UNITY &bull; SHADERS &bull; VFX &bull; EDITOR TOOLS</p>
         </div>
 
         <!-- 4 Interactive Portal Cards with the iconic neon green / lime accents & pill badges -->
@@ -1479,9 +1479,62 @@
           </div>
         </div>
 
-        <!-- Tech Art Flow Container (Clean blank canvas ready for new content) -->
+        <!-- Tech Art Flow Container -->
         <div class="techart-flow">
-          <!-- Content to be added here -->
+
+          <!-- 01: UNITY EDITOR UTILITIES -->
+          <section class="about-flow-section hero-narrative-card">
+            <div class="section-tag-line">
+              <span class="sec-num">01</span>
+              <span class="sec-label">UNITY EDITOR TOOLS &amp; WORKFLOW EXTENSIONS</span>
+            </div>
+            <div class="narrative-content">
+              <div class="welcome-badge">
+                <span class="welcome-text">EDITOR SCRIPTING // WORKFLOW OPTIMIZATION</span>
+              </div>
+              <h2 class="narrative-headline">
+                Unity Editor Utilities &mdash; Auto-Save &amp; Custom Canvas Anchors
+              </h2>
+              <div class="narrative-body">
+                <p>
+                  A suite of lightweight, production-focused Unity Editor utilities engineered to accelerate artist and designer workflows, reduce repetitive manual tasks, and safeguard work across multi-person game projects.
+                </p>
+              </div>
+              <ul class="resume-bullet-list" style="margin-top: 1rem;">
+                <li><strong>Non-Intrusive Auto-Save Utility:</strong> Configurable periodic auto-save engine featuring scene-dirty state detection, background asset serialization, and emergency crash recovery hooks &mdash; preventing scene data loss without interrupting active editor tasks.</li>
+                <li><strong>One-Click Canvas Anchor Tool:</strong> Custom RectTransform inspector utility that snaps anchors directly to the current bounding box of any UI element with a single click or keyboard shortcut. Eliminates tedious anchor-slider adjustments and dramatically speeds up responsive mobile layout setup across 16:9, 9:16, and 4:3 viewports.</li>
+                <li><strong>Asset Pipeline Automation:</strong> Built using custom Inspector GUIs, <code>EditorWindow</code>, and <code>AssetPostprocessor</code> scripts, providing intuitive interfaces and one-click commands for designers.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 02: SHADER GRAPH & RENDERING EXPERIMENTS -->
+          <section class="about-flow-section hero-narrative-card">
+            <div class="section-tag-line">
+              <span class="sec-num">02</span>
+              <span class="sec-label">SHADERS &amp; REAL-TIME RENDERING EXPERIMENTS</span>
+            </div>
+            <div class="narrative-content">
+              <div class="welcome-badge">
+                <span class="welcome-text">URP // SHADER GRAPH // POST-PROCESSING</span>
+              </div>
+              <h2 class="narrative-headline">
+                Technical Art &amp; Real-Time Shader Showcase
+              </h2>
+              <div class="narrative-body">
+                <p>
+                  A collection of real-time shaders and custom URP rendering features built in Unity's Universal Render Pipeline, balanced for high visual impact and strict performance budgets.
+                </p>
+              </div>
+              <ul class="resume-bullet-list" style="margin-top: 1rem;">
+                <li><strong>Dynamic Noise Dissolve Shader:</strong> Procedural 3D Simplex/Perlin noise burn-away effect with configurable emissive edge glow, dual-color hot boundaries, and material property block hooks for dynamic gameplay integration.</li>
+                <li><strong>Stylized Depth-Fading Water:</strong> Unlit stylized water shader utilizing camera depth texture comparison for shore foam, directional vertex wave displacement, and specular glints.</li>
+                <li><strong>Retro Pixelation &amp; Dither Post-Processing:</strong> Custom Scriptable Render Feature implementing low-fi color quantization, Bayer dithering, and custom resolution downsampling passes without impacting CPU render thread timings.</li>
+                <li><strong>Profiling &amp; Performance Budgeting:</strong> Thoroughly profiled with Unity Frame Debugger and Profiler, keeping draw calls and SetPass calls minimal for mobile and WebGL performance.</li>
+              </ul>
+            </div>
+          </section>
+
         </div>
 
       </div>
@@ -1713,117 +1766,144 @@
             
             <div class="skills-spectrum-box">
               
-              <!-- 01: PROGRAMMING & SHADING LANGUAGES -->
+              <!-- 01: TECHNICAL ART & RENDERING -->
               <div class="spectrum-row">
                 <div class="spectrum-header">
-                  <span class="spec-cat-num">A.</span>
-                  <div class="spec-cat-meta">
-                    <span class="spec-cat-name">PROGRAMMING &amp; SHADING</span>
-                    <span class="spec-cat-sub">Engine Logic &amp; Shader Pipelines</span>
-                  </div>
-                </div>
-                <div class="spectrum-chips">
-                  <span class="s-chip highlight"><strong class="chip-key">C#</strong> &mdash; Systems Architecture, OOP &amp; Gameplay Logic</span>
-                  <span class="s-chip highlight"><strong class="chip-key">HLSL</strong> &mdash; Custom Surface &amp; Vertex/Fragment Shaders</span>
-                  <span class="s-chip"><strong class="chip-key">Python</strong> &mdash; Tool Automation, Data Processing &amp; Telemetry</span>
-                  <span class="s-chip"><strong class="chip-key">C++</strong> &mdash; Data Structures, Memory &amp; Systems Fundamentals</span>
-                  <span class="s-chip"><strong class="chip-key">JavaScript / Web</strong> &mdash; Interactive Tools, DOM &amp; REST APIs</span>
-                  <span class="s-chip"><strong class="chip-key">HTML5 / CSS3</strong> &mdash; Responsive Tool UI &amp; Web Layouts</span>
-                </div>
-              </div>
-
-              <!-- 02: GAMEPLAY & SYSTEMS ENGINEERING -->
-              <div class="spectrum-row">
-                <div class="spectrum-header">
-                  <span class="spec-cat-num">B.</span>
-                  <div class="spec-cat-meta">
-                    <span class="spec-cat-name">GAMEPLAY &amp; SYSTEMS</span>
-                    <span class="spec-cat-sub">Mechanics, Networking &amp; Architecture</span>
-                  </div>
-                </div>
-                <div class="spectrum-chips">
-                  <span class="s-chip highlight">Gameplay Architecture &amp; State Machines</span>
-                  <span class="s-chip highlight">Multiplayer Synchronization (Netcode for GameObjects)</span>
-                  <span class="s-chip">Unity Relay, Lobby &amp; Matchmaking Services</span>
-                  <span class="s-chip">Client-Server &amp; Host-Client Networking Models</span>
-                  <span class="s-chip">Physics-Driven Interactions &amp; Rigidbody Dynamics</span>
-                  <span class="s-chip">ScriptableObject-Driven Modular Architecture</span>
-                  <span class="s-chip">Procedural Generation &amp; Deterministic Algorithms</span>
-                  <span class="s-chip">Rapid Mechanics Prototyping &amp; Iteration</span>
-                </div>
-              </div>
-
-              <!-- 03: TECHNICAL ART & REAL-TIME RENDERING -->
-              <div class="spectrum-row">
-                <div class="spectrum-header">
-                  <span class="spec-cat-num">C.</span>
+                  <span class="spec-cat-num">01.</span>
                   <div class="spec-cat-meta">
                     <span class="spec-cat-name">TECHNICAL ART &amp; RENDERING</span>
-                    <span class="spec-cat-sub">Visual Shading, Post-Processing &amp; VFX</span>
+                    <span class="spec-cat-sub">Shader Graph, URP &amp; Real-Time Shading</span>
                   </div>
                 </div>
                 <div class="spectrum-chips">
-                  <span class="s-chip highlight">Custom Shader Graph Pipelines</span>
-                  <span class="s-chip highlight">Procedural Dissolve, Noise &amp; Emission Effects</span>
-                  <span class="s-chip">Render Textures &amp; Screen-Space Pixelation Passes</span>
-                  <span class="s-chip">Post-Processing Stack, Color Grading &amp; HDR Bloom</span>
-                  <span class="s-chip">PBR Material Workflows &amp; Texture Mapping</span>
-                  <span class="s-chip">VFX Graph &amp; Particle Systems</span>
-                  <span class="s-chip">Real-Time Lighting, Lightmapping &amp; Skyboxes</span>
-                  <span class="s-chip">Draw Call Reduction &amp; Frame Debugger Analysis</span>
-                  <span class="s-chip">Multi-Resolution Canvas &amp; Dynamic UI Anchoring</span>
+                  <span class="s-chip highlight"><strong class="chip-key">Unity Shader Graph</strong></span>
+                  <span class="s-chip highlight"><strong class="chip-key">URP (Universal Render Pipeline)</strong></span>
+                  <span class="s-chip">Post-Processing &amp; Volumes</span>
+                  <span class="s-chip">Lighting (Baked &amp; Realtime)</span>
+                  <span class="s-chip">Material Setup &amp; PBR Workflows</span>
+                  <span class="s-chip">Performance Budgeting</span>
                 </div>
               </div>
 
-              <!-- 04: GAME ENGINES & PLATFORMS -->
+              <!-- 02: UNITY EDITOR TOOLS -->
               <div class="spectrum-row">
                 <div class="spectrum-header">
-                  <span class="spec-cat-num">D.</span>
+                  <span class="spec-cat-num">02.</span>
                   <div class="spec-cat-meta">
-                    <span class="spec-cat-name">GAME ENGINES &amp; ECOSYSTEM</span>
-                    <span class="spec-cat-sub">Primary Runtime &amp; Frameworks</span>
+                    <span class="spec-cat-name">UNITY EDITOR TOOLS</span>
+                    <span class="spec-cat-sub">Custom Editor Windows &amp; Automation</span>
                   </div>
                 </div>
                 <div class="spectrum-chips">
-                  <span class="s-chip highlight"><strong class="chip-key">Unity</strong> &mdash; Core Engine Architecture, C# Runtime &amp; URP Pipeline</span>
-                  <span class="s-chip"><strong class="chip-key">Unreal Engine</strong> &mdash; Blueprints, Gameplay Framework &amp; Level Design</span>
+                  <span class="s-chip highlight">Custom Inspector GUI</span>
+                  <span class="s-chip highlight">EditorWindow Scripting</span>
+                  <span class="s-chip">Auto-Save Tools</span>
+                  <span class="s-chip">Custom Canvas Anchors</span>
+                  <span class="s-chip">Asset Workflow Automation</span>
                 </div>
               </div>
 
-              <!-- 05: ASSET PIPELINE & DCC SOFTWARES -->
+              <!-- 03: VFX & PARTICLES -->
               <div class="spectrum-row">
                 <div class="spectrum-header">
-                  <span class="spec-cat-num">E.</span>
+                  <span class="spec-cat-num">03.</span>
                   <div class="spec-cat-meta">
-                    <span class="spec-cat-name">ASSET PIPELINE &amp; DCC TOOLS</span>
-                    <span class="spec-cat-sub">Asset Prep, Optimization &amp; PBR Texturing</span>
+                    <span class="spec-cat-name">VFX &amp; PARTICLES</span>
+                    <span class="spec-cat-sub">Particle Systems &amp; Visual FX</span>
                   </div>
                 </div>
                 <div class="spectrum-chips">
-                  <span class="s-chip highlight"><strong class="chip-key">Autodesk Maya &amp; Blender</strong> &mdash; Asset Prep, Pivot Alignment &amp; Clean Engine Exports</span>
-                  <span class="s-chip highlight"><strong class="chip-key">Substance 3D Painter</strong> &mdash; PBR Texture Baking &amp; Material Map Authoring</span>
-                  <span class="s-chip"><strong class="chip-key">Adobe Photoshop</strong> &mdash; Texture Masking, Normal Map Tweaks &amp; UI Assets</span>
-                  <span class="s-chip"><strong class="chip-key">Adobe Illustrator</strong> &mdash; Vector Graphics &amp; Clean UI Iconography</span>
+                  <span class="s-chip highlight">Unity Particle System (Shuriken)</span>
+                  <span class="s-chip">Niagara (Unreal &mdash; foundational)</span>
+                  <span class="s-chip">VFX Graph (exploring)</span>
+                  <span class="s-chip">Screen-space Effects</span>
                 </div>
               </div>
 
-              <!-- 06: PRODUCTION PIPELINE & TELEMETRY TOOLS -->
+              <!-- 04: OPTIMIZATION & PROFILING -->
               <div class="spectrum-row">
                 <div class="spectrum-header">
-                  <span class="spec-cat-num">F.</span>
+                  <span class="spec-cat-num">04.</span>
                   <div class="spec-cat-meta">
-                    <span class="spec-cat-name">PIPELINE &amp; WORKFLOW TOOLS</span>
-                    <span class="spec-cat-sub">Version Control, Tooling &amp; Data Analysis</span>
+                    <span class="spec-cat-name">OPTIMIZATION &amp; PROFILING</span>
+                    <span class="spec-cat-sub">Frame Analysis &amp; Draw Call Reduction</span>
                   </div>
                 </div>
                 <div class="spectrum-chips">
-                  <span class="s-chip highlight">Git &amp; GitHub (Branching &amp; Release Flow)</span>
-                  <span class="s-chip highlight">GitHub Large File Storage (Git LFS)</span>
-                  <span class="s-chip"><strong class="chip-key">Notion &amp; Miro</strong> &mdash; GDD Specs, Mechanics Mapping &amp; Logic Flows</span>
-                  <span class="s-chip">Visual Studio / VS Code</span>
-                  <span class="s-chip">FastAPI &mdash; Lightweight Telemetry Backend</span>
-                  <span class="s-chip">React &amp; Vite &mdash; Data Visualization Dashboard</span>
-                  <span class="s-chip">pandas &mdash; Event Telemetry &amp; Log Analysis</span>
+                  <span class="s-chip highlight">Unity Profiler</span>
+                  <span class="s-chip highlight">Frame Debugger</span>
+                  <span class="s-chip">Draw Call &amp; SetPass Reduction</span>
+                  <span class="s-chip">Texture Compression (ASTC/DXT)</span>
+                  <span class="s-chip">Occlusion Culling</span>
+                </div>
+              </div>
+
+              <!-- 05: 3D & ART TOOLS -->
+              <div class="spectrum-row">
+                <div class="spectrum-header">
+                  <span class="spec-cat-num">05.</span>
+                  <div class="spec-cat-meta">
+                    <span class="spec-cat-name">3D &amp; ART TOOLS</span>
+                    <span class="spec-cat-sub">DCC Modeling, Rigging &amp; Texturing</span>
+                  </div>
+                </div>
+                <div class="spectrum-chips">
+                  <span class="s-chip highlight"><strong class="chip-key">Blender</strong> &mdash; Modeling, UV Unwrap, Basic Rigging</span>
+                  <span class="s-chip"><strong class="chip-key">Autodesk Maya</strong> &mdash; Foundational</span>
+                  <span class="s-chip highlight"><strong class="chip-key">Substance 3D Painter</strong> &mdash; Texturing, PBR</span>
+                  <span class="s-chip"><strong class="chip-key">Adobe Photoshop</strong></span>
+                </div>
+              </div>
+
+              <!-- 06: PROGRAMMING & WORKFLOW -->
+              <div class="spectrum-row">
+                <div class="spectrum-header">
+                  <span class="spec-cat-num">06.</span>
+                  <div class="spec-cat-meta">
+                    <span class="spec-cat-name">PROGRAMMING &amp; WORKFLOW</span>
+                    <span class="spec-cat-sub">Language, IDEs &amp; Version Control</span>
+                  </div>
+                </div>
+                <div class="spectrum-chips">
+                  <span class="s-chip highlight"><strong class="chip-key">C# (Unity)</strong></span>
+                  <span class="s-chip highlight">Git / GitHub</span>
+                  <span class="s-chip">Visual Studio</span>
+                  <span class="s-chip">VS Code</span>
+                  <span class="s-chip">Agile / Scrum (Game Jams)</span>
+                </div>
+              </div>
+
+              <!-- 07: UNITY SYSTEMS -->
+              <div class="spectrum-row">
+                <div class="spectrum-header">
+                  <span class="spec-cat-num">07.</span>
+                  <div class="spec-cat-meta">
+                    <span class="spec-cat-name">UNITY SYSTEMS</span>
+                    <span class="spec-cat-sub">Cinemachine, Input &amp; Architecture</span>
+                  </div>
+                </div>
+                <div class="spectrum-chips">
+                  <span class="s-chip highlight">Cinemachine</span>
+                  <span class="s-chip highlight">Input System (New)</span>
+                  <span class="s-chip">Canvas / UGUI Layout &amp; Scaling</span>
+                  <span class="s-chip">Animator &amp; State Machines</span>
+                  <span class="s-chip">Prefab Architecture</span>
+                </div>
+              </div>
+
+              <!-- 08: MOBILE & TEAMWORK -->
+              <div class="spectrum-row">
+                <div class="spectrum-header">
+                  <span class="spec-cat-num">08.</span>
+                  <div class="spec-cat-meta">
+                    <span class="spec-cat-name">MOBILE &amp; TEAMWORK</span>
+                    <span class="spec-cat-sub">Cross-Platform Scaling &amp; Collaboration</span>
+                  </div>
+                </div>
+                <div class="spectrum-chips">
+                  <span class="s-chip highlight">Mobile Performance Optimization</span>
+                  <span class="s-chip highlight">Cross-Platform UI Scaling</span>
+                  <span class="s-chip">Cross-Discipline Collaboration (Art &harr; Code)</span>
                 </div>
               </div>
 
@@ -1840,11 +1920,14 @@
             <div class="credentials-bar">
               <div class="edu-feature-box">
                 <div class="box-tag">ACADEMIC BACKGROUND</div>
-                <div class="box-main-title">B.Sc. in Game Design &amp; Development</div>
-                <div class="box-sub">ICAT Design and Media College, Bengaluru &bull; 2024 &ndash; 2027 (Expected)</div>
+                <div class="box-main-title">BSc in Game Design &amp; Development</div>
+                <div class="box-sub">ICAT Design and Media College, Bengaluru &bull; Expected March 2027</div>
                 <p class="box-desc">
-                  Focused training in Game Programming, Engine Architecture, 3D Modeling (Maya/Blender), PBR Texturing (Substance Painter), Game Physics, and Shader Development.
+                  Relevant Coursework: 3D Game Engines, Technical Art Pipelines, Shader Programming, Game Physics, Level Design, 3D Modeling &amp; Texturing.
                 </p>
+                <div style="margin-top: 0.75rem; padding-top: 0.65rem; border-top: 1px dashed rgba(255,255,255,0.1); font-size: 0.82rem; color: #a3e635; font-family: var(--font-mono);">
+                  ★ GDAI Student Ambassador Program (2026&ndash;27)
+                </div>
               </div>
 
               <div class="languages-feature-box">
@@ -1855,16 +1938,12 @@
                     <span class="l-tag">Fluent</span>
                   </div>
                   <div class="lang-item">
-                    <span class="l-name">Hindi</span>
-                    <span class="l-tag">Conversational</span>
-                  </div>
-                  <div class="lang-item">
-                    <span class="l-name">Tamil</span>
-                    <span class="l-tag">Conversational</span>
-                  </div>
-                  <div class="lang-item">
                     <span class="l-name">Malayalam</span>
                     <span class="l-tag">Native</span>
+                  </div>
+                  <div class="lang-item">
+                    <span class="l-name">Hindi</span>
+                    <span class="l-tag">Conversational</span>
                   </div>
                 </div>
               </div>
@@ -1884,27 +1963,31 @@
                   Currently seeking opportunities where technical art, shader math, and gameplay engineering meet:
                 </p>
                 <div class="role-chip-cluster">
-                  <span class="r-pill primary">Gameplay Programmer</span>
                   <span class="r-pill primary">Technical Artist</span>
-                  <span class="r-pill">Unity Game Developer</span>
-                  <span class="r-pill">Tools Programmer</span>
-                  <span class="r-pill">Game Systems Engineer</span>
+                  <span class="r-pill primary">Gameplay Programmer</span>
+                  <span class="r-pill">Unity Tools Programmer</span>
                   <span class="r-pill">Shader &amp; VFX Developer</span>
+                  <span class="r-pill">Game Systems Engineer</span>
+                  <span class="r-pill">Unity Game Developer</span>
                 </div>
               </div>
 
               <div class="cta-direct-col">
                 <div class="cta-box-glow">
                   <div class="cta-glow-title">LET'S BUILD SOMETHING GREAT</div>
-                  <p class="cta-glow-sub">Available for full-time studio roles, freelance technical art, and gameplay mechanics contract work.</p>
+                  <p class="cta-glow-sub">Available for studio roles, technical art pipelines, shader development, and editor tooling contracts.</p>
                   <div class="cta-action-group">
                     <button type="button" class="action-btn-main" id="aboutToContactBtn">
                       <span>OPEN CONTACT FORM</span>
                       <span class="arrow">&rarr;</span>
                     </button>
-                    <a href="resume.pdf" target="_blank" rel="noopener" class="action-btn-outline">
+                    <a href="#resume" class="action-btn-main" id="aboutToResumeBtn" style="background:#141b24; color:#7dd3fc; border:1px solid #293545;">
+                      <span>VIEW FULL RÉSUMÉ</span>
+                      <span class="arrow">&rarr;</span>
+                    </a>
+                    <a href="resume.pdf" download="Mubeen_M_Resume.pdf" target="_blank" rel="noopener" class="action-btn-outline">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-                      <span>RÉSUMÉ PDF</span>
+                      <span>DOWNLOAD PDF</span>
                     </a>
                   </div>
                 </div>
@@ -1914,6 +1997,251 @@
           </section>
 
         </div><!-- /about-flow -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       05. DEDICATED FULL SCREEN DIGITAL RÉSUMÉ VIEW
+       ========================================================================= -->
+  <section class="screen-view resume-screen-view" id="resumeScreenView" aria-label="Official Résumé Section" hidden>
+
+    <!-- Top Bar with Back Navigation -->
+    <div class="screen-topbar">
+      <button type="button" class="screen-back-btn" id="resumeBackBtn" aria-label="Back to Hub">
+        <svg class="back-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span class="back-text">BACK TO HUB</span>
+      </button>
+
+      <div class="screen-meta-badge">
+        <span class="status-indicator"></span>
+        <span>OFFICIAL CURRICULUM VITAE // 2026</span>
+      </div>
+    </div>
+
+    <!-- Scrollable Resume Container -->
+    <div class="screen-scroll-container">
+      <div class="screen-resume-panel">
+
+        <!-- Top Action Bar (Print & Download Options) -->
+        <div class="resume-top-actions">
+          <button type="button" class="resume-action-btn" id="resumePrintBtn" aria-label="Print or Save Résumé as PDF">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>PRINT / SAVE AS PDF</span>
+          </button>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="resume-action-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            <span>OPEN PDF DIRECTLY</span>
+          </a>
+          <a href="resume.pdf" download="Mubeen_M_Technical_Artist_Resume.pdf" class="resume-action-btn primary-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>DOWNLOAD OFFICIAL PDF</span>
+          </a>
+        </div>
+
+        <!-- Printable / Digitized Resume Paper Document -->
+        <article class="resume-paper" id="resumePaper">
+
+          <!-- Header / Identity Block -->
+          <header class="resume-paper-header">
+            <h1 class="resume-paper-name">MUBEEN M</h1>
+            <div class="resume-paper-role">TECHNICAL ARTIST | UNITY &bull; SHADERS &bull; VFX &bull; EDITOR TOOLS</div>
+            <div class="resume-paper-meta">
+              <span>Bengaluru, India</span>
+              <span>&bull;</span>
+              <a href="tel:+919846554645">+91 9846554645</a>
+              <span>&bull;</span>
+              <a href="mailto:mubeenm2005@gmail.com">mubeenm2005@gmail.com</a>
+            </div>
+            <div class="resume-paper-links">
+              <a href="https://mubiii2.github.io/" target="_blank" rel="noopener" class="resume-paper-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <span>PORTFOLIO</span>
+              </a>
+              <a href="https://github.com/mubiii2" target="_blank" rel="noopener" class="resume-paper-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GITHUB</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mubeen-m-031a0032b/" target="_blank" rel="noopener" class="resume-paper-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LINKEDIN</span>
+              </a>
+            </div>
+          </header>
+
+          <!-- 01: Summary -->
+          <section class="resume-paper-section">
+            <h2 class="resume-section-heading">SUMMARY</h2>
+            <p class="resume-summary-body">
+              Early-career game developer focused on the intersection of art and programming. Experienced in building Unity Editor utilities to improve artist workflows, implementing shaders and real-time effects (URP, Shader Graph), and setting up cameras, lighting, and game feel for interactive projects. Comfortable bridging the gap between artistic intent and technical constraints, with a solid foundation in C#, Unity, and 3D pipelines.
+            </p>
+          </section>
+
+          <!-- 02: Technical Skills -->
+          <section class="resume-paper-section">
+            <h2 class="resume-section-heading">TECHNICAL SKILLS</h2>
+            <div class="resume-skills-grid">
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Technical Art &amp; Rendering</div>
+                <div class="resume-skill-values">Unity Shader Graph, URP (Universal Render Pipeline), Post-Processing &amp; Volumes, Lighting (Baked &amp; Realtime), Material Setup, Performance Budgeting</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Unity Editor Tools</div>
+                <div class="resume-skill-values">Custom Inspector GUI, EditorWindow, Auto-Save Tools, Custom Canvas Anchors, Asset Workflow Automation</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">VFX &amp; Particles</div>
+                <div class="resume-skill-values">Unity Particle System (Shuriken), Niagara (Unreal &mdash; foundational), VFX Graph (exploring), Screen-space Effects</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Optimization &amp; Profiling</div>
+                <div class="resume-skill-values">Unity Profiler, Frame Debugger, Draw Call &amp; SetPass Reduction, Texture Compression, Occlusion Culling</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">3D &amp; Art Tools</div>
+                <div class="resume-skill-values">Blender (modeling, UV unwrap, basic rigging), Autodesk Maya (foundational), Substance 3D Painter (texturing, PBR), Adobe Photoshop</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Programming &amp; Workflow</div>
+                <div class="resume-skill-values">C# (Unity), Git / GitHub, Visual Studio, VS Code, Agile / Scrum (Game Jams)</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Unity Systems</div>
+                <div class="resume-skill-values">Cinemachine, Input System (New), Canvas / UGUI Layout &amp; Scaling, Animator &amp; State Machines, Prefab Architecture</div>
+              </div>
+              <div class="resume-skill-entry">
+                <div class="resume-skill-label">Mobile &amp; Teamwork</div>
+                <div class="resume-skill-values">Mobile Performance Optimization, Cross-Platform UI Scaling, Cross-Discipline Collaboration (Art &harr; Code)</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 03: Selected Projects -->
+          <section class="resume-paper-section">
+            <h2 class="resume-section-heading">SELECTED PROJECTS</h2>
+
+            <!-- Project 1 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Doctor Guruji &mdash; BYOG Game Jam 2024</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, 2D Art Pipeline, Animation</div>
+              <ul class="resume-bullet-list">
+                <li>Designed and implemented a custom 2D animation and state machine system for a chaotic time-management game built in under 48 hours.</li>
+                <li>Managed asset pipeline from sprite import to prefab assembly, ensuring correct pivot alignment, sorting layers, and sprite sheet slicing.</li>
+                <li>Built responsive screen-shake, particle bursts, and UI feedback systems to heighten game feel.</li>
+                <li>Delivered a complete, polished submission within the jam deadline; ranked among community favorites.</li>
+              </ul>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Unity Editor Tools &mdash; Auto-Save &amp; Canvas Custom Anchors</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, Editor Scripting</div>
+              <ul class="resume-bullet-list">
+                <li>Developed a lightweight, non-intrusive auto-save utility with configurable intervals and scene-dirty detection, preventing data loss across multi-person projects.</li>
+                <li>Built a custom Canvas Anchor utility that snaps RectTransform anchors to current bounding boxes in one click, cutting UI setup time significantly for mobile multi-resolution workflows.</li>
+                <li>Published tools as open-source packages on GitHub with clear documentation for artist and designer use.</li>
+              </ul>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Technical Art &amp; Rendering Experiments</div>
+              </div>
+              <div class="resume-project-tagline">Unity, URP, Shader Graph</div>
+              <ul class="resume-bullet-list">
+                <li>Created a collection of real-time shaders including dissolve effects (noise-driven edge glow), custom unlit stylized water with depth fading, and a procedural vertex-displacement wind shader.</li>
+                <li>Implemented a retro post-processing stack (dither, color quantize, pixelation) via custom URP render features.</li>
+                <li>Documented performance impact using Frame Debugger, keeping draw calls within mobile budgets.</li>
+              </ul>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Campus 99 &mdash; 4v4 Multiplayer FPS</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, Photon PUN 2, 3D Art Pipeline | Winner, College Game Jam</div>
+              <ul class="resume-bullet-list">
+                <li>Served as Technical Artist and Gameplay Programmer for a fast-paced multiplayer FPS; won Best Game at College Game Jam.</li>
+                <li>Set up all weapon models, rigged arms, animations, and muzzle flash / bullet impact particle systems.</li>
+                <li>Configured Cinemachine camera rigs with procedural recoil, FOV kick, and sprint bobbing for tight combat feel.</li>
+                <li>Profiled and optimized indoor arena lighting and occlusion culling, maintaining 60 FPS across mid-spec target hardware.</li>
+              </ul>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Active Ragdoll Physics Game (In Development)</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, Physics, 3D Animation</div>
+              <ul class="resume-bullet-list">
+                <li>Implemented physics-driven character movement blending configurable joints with animated target poses.</li>
+                <li>Developed balance recovery routines and procedural hit reactions, tuning joint spring and damper values for comedic yet responsive control.</li>
+                <li>Set up custom physics materials, collision layers, and camera tracking to support emergent gameplay moments.</li>
+              </ul>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">The Last Experiment &mdash; Time-Travel Puzzle-Platformer</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, Level Design, Lighting</div>
+              <ul class="resume-bullet-list">
+                <li>Built dual-timeline rendering using layered lighting and post-processing profiles to distinguish past and present states instantly.</li>
+                <li>Scripted core time-rewind mechanic recording and replaying transform and velocity states.</li>
+                <li>Crafted atmosphere with volumetric fog, localized particle motes, and ambient audio cues.</li>
+              </ul>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="resume-project-card">
+              <div class="resume-project-title-row">
+                <div class="resume-project-heading">Reverse It &mdash; Mobile Puzzle Game</div>
+              </div>
+              <div class="resume-project-tagline">Unity, C#, Mobile Optimization, UI/UX | 1st Place Winner, College Mobile Jam</div>
+              <ul class="resume-bullet-list">
+                <li>Designed and programmed a minimalist puzzle game; won 1st Place at College Mobile Jam.</li>
+                <li>Handled end-to-end mobile build pipeline: touch input, safe-area Canvas anchors, frame-rate capping, and texture compression (ASTC).</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 04: Education -->
+          <section class="resume-paper-section">
+            <h2 class="resume-section-heading">EDUCATION</h2>
+            <div class="resume-edu-block">
+              <div class="resume-edu-headline">ICAT Design and Media College, Bengaluru</div>
+              <div class="resume-edu-subline">BSc in Game Design and Development &bull; Expected Graduation: March 2027</div>
+              <p class="resume-summary-body" style="margin-top: 0.35rem; font-size: 0.86rem; color: #94a3b8;">
+                Relevant Coursework: 3D Game Engines, Technical Art Pipelines, Shader Programming, Game Physics, Level Design, 3D Modeling &amp; Texturing.
+              </p>
+            </div>
+            <div class="resume-edu-block">
+              <div class="resume-edu-headline">GDAI Student Ambassador Program (2026&ndash;27)</div>
+              <div class="resume-edu-subline">Selected ambassador representing game dev student community</div>
+            </div>
+          </section>
+
+          <!-- 05: Languages -->
+          <section class="resume-paper-section">
+            <h2 class="resume-section-heading">LANGUAGES</h2>
+            <div class="resume-lang-row">
+              <strong>English</strong> (Fluent), <strong>Malayalam</strong> (Native), <strong>Hindi</strong> (Conversational)
+            </div>
+          </section>
+
+        </article>
 
       </div>
     </div>

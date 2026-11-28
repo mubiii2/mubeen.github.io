@@ -18,10 +18,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const techartBackBtn = document.getElementById('techartBackBtn');
   const workScreenView = document.getElementById('workScreenView');
   const workBackBtn = document.getElementById('workBackBtn');
+  const resumeScreenView = document.getElementById('resumeScreenView');
+  const resumeBackBtn = document.getElementById('resumeBackBtn');
+  const resumePrintBtn = document.getElementById('resumePrintBtn');
+  const headerResumeLink = document.getElementById('headerResumeLink');
+  const aboutToResumeBtn = document.getElementById('aboutToResumeBtn');
   let isContactScreenOpen = false;
   let isAboutScreenOpen = false;
   let isTechartScreenOpen = false;
   let isWorkScreenOpen = false;
+  let isResumeScreenOpen = false;
 
   // ---------------------------------------------------------------------------
   // CENTRAL ROUTER: Handles Browser Back / Forward & In-Page Navigation
@@ -37,6 +43,8 @@ document.addEventListener('DOMContentLoaded', () => {
       showAboutScreen(false);
     } else if (section === 'techart') {
       showTechartScreen(false);
+    } else if (section === 'resume') {
+      showResumeScreen(false);
     } else if (section === 'work') {
       showWorkScreen(false);
       if (subParam) {
@@ -62,11 +70,12 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeAllScreens(updateHistory = false) {
-    document.body.classList.remove('contact-screen-active', 'about-screen-active', 'techart-screen-active', 'work-screen-active');
+    document.body.classList.remove('contact-screen-active', 'about-screen-active', 'techart-screen-active', 'work-screen-active', 'resume-screen-active');
     isContactScreenOpen = false;
     isAboutScreenOpen = false;
     isTechartScreenOpen = false;
     isWorkScreenOpen = false;
+    isResumeScreenOpen = false;
 
     closeAllProjectDetails(false);
 
@@ -80,6 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!isAboutScreenOpen && aboutScreenView) aboutScreenView.hidden = true;
       if (!isTechartScreenOpen && techartScreenView) techartScreenView.hidden = true;
       if (!isWorkScreenOpen && workScreenView) workScreenView.hidden = true;
+      if (!isResumeScreenOpen && resumeScreenView) resumeScreenView.hidden = true;
     }, 380);
   }
 
@@ -95,6 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (isAboutScreenOpen) closeAboutScreen(false);
     if (isTechartScreenOpen) closeTechartScreen(false);
     if (isWorkScreenOpen) closeWorkScreen(false);
+    if (isResumeScreenOpen) closeResumeScreen(false);
 
     if (contactScreenView) {
       contactScreenView.hidden = false;
@@ -127,6 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (isContactScreenOpen) closeContactScreen(false);
     if (isTechartScreenOpen) closeTechartScreen(false);
     if (isWorkScreenOpen) closeWorkScreen(false);
+    if (isResumeScreenOpen) closeResumeScreen(false);
 
     if (aboutScreenView) {
       aboutScreenView.hidden = false;
@@ -159,6 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (isContactScreenOpen) closeContactScreen(false);
     if (isAboutScreenOpen) closeAboutScreen(false);
     if (isWorkScreenOpen) closeWorkScreen(false);
+    if (isResumeScreenOpen) closeResumeScreen(false);
 
     if (techartScreenView) {
       techartScreenView.hidden = false;
@@ -191,6 +204,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (isContactScreenOpen) closeContactScreen(false);
     if (isAboutScreenOpen) closeAboutScreen(false);
     if (isTechartScreenOpen) closeTechartScreen(false);
+    if (isResumeScreenOpen) closeResumeScreen(false);
 
     if (workScreenView) {
       workScreenView.hidden = false;
@@ -217,6 +231,39 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => {
       if (!isWorkScreenOpen && workScreenView) {
         workScreenView.hidden = true;
+      }
+    }, 380);
+  }
+
+  function showResumeScreen(updateHistory = true) {
+    if (isContactScreenOpen) closeContactScreen(false);
+    if (isAboutScreenOpen) closeAboutScreen(false);
+    if (isTechartScreenOpen) closeTechartScreen(false);
+    if (isWorkScreenOpen) closeWorkScreen(false);
+
+    if (resumeScreenView) {
+      resumeScreenView.hidden = false;
+      resumeScreenView.scrollTop = 0;
+      void resumeScreenView.offsetWidth; // Reflow
+    }
+
+    document.body.classList.add('resume-screen-active');
+    isResumeScreenOpen = true;
+    if (updateHistory) navigateTo('#resume');
+  }
+
+  function closeResumeScreen(updateHistory = true) {
+    document.body.classList.remove('resume-screen-active');
+    isResumeScreenOpen = false;
+
+    if (updateHistory) {
+      returnToHub();
+      return;
+    }
+
+    setTimeout(() => {
+      if (!isResumeScreenOpen && resumeScreenView) {
+        resumeScreenView.hidden = true;
       }
     }, 380);
   }
@@ -388,6 +435,28 @@ document.addEventListener('DOMContentLoaded', () => {
   if (workBackBtn) {
     workBackBtn.addEventListener('click', () => closeWorkScreen(true));
   }
+  if (resumeBackBtn) {
+    resumeBackBtn.addEventListener('click', () => closeResumeScreen(true));
+  }
+
+  // Bind Resume Action Buttons
+  if (resumePrintBtn) {
+    resumePrintBtn.addEventListener('click', () => {
+      window.print();
+    });
+  }
+  if (headerResumeLink) {
+    headerResumeLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showResumeScreen(true);
+    });
+  }
+  if (aboutToResumeBtn) {
+    aboutToResumeBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      showResumeScreen(true);
+    });
+  }
 
   // Bind cross-link button in About screen to open Contact screen directly
   if (aboutToContactBtn) {
@@ -399,7 +468,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape') {
       if (window.location.hash.startsWith('#work/')) {
         closeAllProjectDetails(true);
-      } else if (isContactScreenOpen || isAboutScreenOpen || isTechartScreenOpen || isWorkScreenOpen) {
+      } else if (isContactScreenOpen || isAboutScreenOpen || isTechartScreenOpen || isWorkScreenOpen || isResumeScreenOpen) {
         returnToHub();
       }
     }
