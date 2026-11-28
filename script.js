@@ -471,6 +471,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Header Résumé Button -> Opens in-page #resume view directly
+  if (headerResumeLink) {
+    headerResumeLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      showResumeScreen(true);
+    });
+  }
+
   // Cross-link from About section to Digital Resume Screen
   if (aboutToResumeBtn) {
     aboutToResumeBtn.addEventListener('click', (e) => {
@@ -495,8 +503,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Listen for Browser Back & Forward buttons (popstate)
+  // Listen for Browser Back & Forward buttons (popstate) and hash changes
   window.addEventListener('popstate', () => {
+    syncRouteFromHash();
+  });
+  window.addEventListener('hashchange', () => {
     syncRouteFromHash();
   });
 
